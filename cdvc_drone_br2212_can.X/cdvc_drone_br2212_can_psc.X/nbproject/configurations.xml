@@ -337,7 +337,7 @@
         <targetDevice>dsPIC33CDVC256MP506</targetDevice>
         <targetHeader></targetHeader>
         <targetPluginBoard></targetPluginBoard>
-        <platformTool>noID</platformTool>
+        <platformTool>pk4hybrid</platformTool>
         <languageToolchain>XCDSC</languageToolchain>
         <languageToolchainVersion>3.31.00</languageToolchainVersion>
         <platform>3</platform>

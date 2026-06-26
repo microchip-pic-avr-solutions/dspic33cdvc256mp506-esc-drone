@@ -67,7 +67,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 checkout scm
-                sh "git submodule update --init"
+				sh "git submodule update --init"
             }
         }
         
@@ -86,6 +86,8 @@ pipeline {
         stage('Build') {
             steps {
                 script {      
+                    sh("npm install -g xml2js")
+		    sh("npm link xml2js")				
                     mplabxProjectBuild(
                         sourceFilePath: "${env.MPLABX_PROJECT_SOURCE}"
                     )
@@ -183,7 +185,7 @@ pipeline {
                         deployBranchList: "${env.DEPLOY_BRANCH_LIST}",
                         deployExcludeFileList: "${env.DEPLOY_EXCLUDE_FOLDER_FILE_LIST}",
                         githubOrgName: "${env.GITHUB_PRODUCTION_ORGANIZATION}",
-                        includeSubmoduleCode: "true"
+						includeSubmoduleCode: "true"
                     )
                 }
             }

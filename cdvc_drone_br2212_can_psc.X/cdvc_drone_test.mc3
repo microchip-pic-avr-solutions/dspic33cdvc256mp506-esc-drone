@@ -1,0 +1,1372 @@
+<config configName="default" projectName="cdvc_drone_test" configVersion="1.3" device="dsPIC33CDVC256MP506" deviceLibraryClass="com.microchip.mcc.melody.Library" coreVersion="5.8.4" spaHostVersion="1.2.1">
+   <usedPackages class="java.util.ArrayList">
+      <package packageName="@mchp-mcc/adc-multicore-driver" version="2.1.5" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/can-fd-driver" version="1.2.2" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/clock-16bit-driver" version="1.2.1" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/dmt-16bit-driver" version="1.0.8" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/dspic33-configuration-bits" version="1.2.5" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/external-interrupt-driver" version="1.1.2" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/ic-driver" version="1.0.7" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/icd-16bit-driver" version="1.0.3" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/main-16bit-manager" version="1.1.4" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/mcp802x-driver" version="1.2.0" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/mcp802x-plib" version="1.2.0" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/pic-16bit" version="5.14.0" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/pic24-dspic33-adc-multicore" version="2.4.6" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/pic24-dspic33-can-fd-upb" version="1.7.0" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/pic24-dspic33-clock-sib" version="1.4.6" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/pic24-dspic33-cmp-dac" version="1.4.5" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/pic24-dspic33-dmt-upb" version="1.1.4" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/pic24-dspic33-ext-interrupt" version="2.2.3" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/pic24-dspic33-interrupt" version="1.4.3" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/pic24-dspic33-mccp-upb" version="1.6.6" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/pic24-dspic33-opamp-ctrl-upb" version="1.4.6" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/pic24-dspic33-pin-manager" version="1.4.1" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/pic24-dspic33-pwm-pc-upb" version="2.5.4" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/pic24-dspic33-reset" version="1.1.3" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/pic24-dspic33-tmr-class-upb" version="1.5.7" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/pic24-dspic33-uart-protocol-upb" version="1.5.4" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/pic24-dspic33-wdt-upb-v1" version="1.2.3" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/pin-content-processor" version="3.11.0" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/uart-driver" version="1.10.3" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+      <package packageName="@mchp-mcc/wdt-16bit-driver" version="1.0.10" contentType="MELODY">
+         <modules class="java.util.ArrayList"/>
+      </package>
+   </usedPackages>
+   <usedClasses class="java.util.TreeMap">
+      <entry>
+         <string>ADC1</string>
+         <string>class com.microchip.mcc.melody.hw.module.HardwareModule</string>
+      </entry>
+      <entry>
+         <string>Application Builder</string>
+         <string>class com.microchip.mcc.melody.module.FrameworkModule</string>
+      </entry>
+      <entry>
+         <string>AutotuningComponent</string>
+         <string>class com.microchip.motorbench.mcc.tune.pmsm.foc.PmsmFocAutotuningModule</string>
+      </entry>
+      <entry>
+         <string>CAN1</string>
+         <string>class com.microchip.mcc.melody.hw.module.HardwareModule</string>
+      </entry>
+      <entry>
+         <string>CMP1</string>
+         <string>class com.microchip.mcc.melody.hw.module.HardwareModule</string>
+      </entry>
+      <entry>
+         <string>Configuration Bits</string>
+         <string>class com.microchip.mcc.melody.hw.module.HardwareModule</string>
+      </entry>
+      <entry>
+         <string>ConstantLoad</string>
+         <string>class com.microchip.motorbench.mcc.mechanical.system.load.constant.ConstantLoadModule</string>
+      </entry>
+      <entry>
+         <string>Customize</string>
+         <string>class com.microchip.motorbench.mcc.custom.CustomizeModule</string>
+      </entry>
+      <entry>
+         <string>DMT</string>
+         <string>class com.microchip.mcc.melody.hw.module.HardwareModule</string>
+      </entry>
+      <entry>
+         <string>DynamicBoard</string>
+         <string>class com.microchip.motorbench.mcc.forward.path.dynamicBoard.DynamicBoardModule</string>
+      </entry>
+      <entry>
+         <string>EXT_INT</string>
+         <string>class com.microchip.mcc.melody.hw.module.HardwareModule</string>
+      </entry>
+      <entry>
+         <string>FocAlgorithm</string>
+         <string>class com.microchip.motorbench.mcc.algorithm.foc.FocAlgorithmModule</string>
+      </entry>
+      <entry>
+         <string>ICD</string>
+         <string>class com.microchip.mcc.melody.hw.module.HardwareModule</string>
+      </entry>
+      <entry>
+         <string>INTERNAL OSCILLATOR</string>
+         <string>class com.microchip.mcc.melody.hw.module.HardwareModule</string>
+      </entry>
+      <entry>
+         <string>INTERRUPT CORE</string>
+         <string>class com.microchip.mcc.melody.hw.module.HardwareModule</string>
+      </entry>
+      <entry>
+         <string>MAIN MANAGER</string>
+         <string>class com.microchip.mcc.melody.hw.module.HardwareModule</string>
+      </entry>
+      <entry>
+         <string>MCP8021</string>
+         <string>class com.microchip.mcc.melody.hw.module.HardwareModule</string>
+      </entry>
+      <entry>
+         <string>OPA</string>
+         <string>class com.microchip.mcc.melody.hw.module.HardwareModule</string>
+      </entry>
+      <entry>
+         <string>PWM</string>
+         <string>class com.microchip.mcc.melody.hw.module.HardwareModule</string>
+      </entry>
+      <entry>
+         <string>Pin Manager</string>
+         <string>class com.microchip.mcc.melody.hw.module.HardwareModule</string>
+      </entry>
+      <entry>
+         <string>PllEstimator</string>
+         <string>class com.microchip.motorbench.mcc.feedback.path.pll.PllEstimatorModule</string>
+      </entry>
+      <entry>
+         <string>PmsmFocSelfCommissioningComponent</string>
+         <string>class com.microchip.motorbench.mcc.self.commissioning.SelfCommissioningModule</string>
+      </entry>
+      <entry>
+         <string>PmsmMotor</string>
+         <string>class com.microchip.motorbench.mcc.motor.pmsm.PmsmMotorModule</string>
+      </entry>
+      <entry>
+         <string>RESET</string>
+         <string>class com.microchip.mcc.melody.hw.module.HardwareModule</string>
+      </entry>
+      <entry>
+         <string>SCCP1</string>
+         <string>class com.microchip.mcc.melody.hw.module.HardwareModule</string>
+      </entry>
+      <entry>
+         <string>SCCP2</string>
+         <string>class com.microchip.mcc.melody.hw.module.HardwareModule</string>
+      </entry>
+      <entry>
+         <string>SimpleAxis</string>
+         <string>class com.microchip.motorbench.mcc.axis.simple.SimpleAxisModule</string>
+      </entry>
+      <entry>
+         <string>TMR1</string>
+         <string>class com.microchip.mcc.melody.hw.module.HardwareModule</string>
+      </entry>
+      <entry>
+         <string>UART2</string>
+         <string>class com.microchip.mcc.melody.hw.module.HardwareModule</string>
+      </entry>
+      <entry>
+         <string>UART3</string>
+         <string>class com.microchip.mcc.melody.hw.module.HardwareModule</string>
+      </entry>
+      <entry>
+         <string>WATCHDOG</string>
+         <string>class com.microchip.mcc.melody.hw.module.HardwareModule</string>
+      </entry>
+      <entry>
+         <string>meta</string>
+         <string>class com.microchip.mcc.melody.hw.module.HardwareModule</string>
+      </entry>
+      <entry>
+         <string>module0</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module106</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module107</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module108</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module109</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module110</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module111</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module112</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module113</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module115</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module119</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module121</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module125</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module127</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module129</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module13</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module131</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module137</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module140</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module146</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module149</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module16</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module21</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module22</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module23</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module31</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module33</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module48</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module68</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module8</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>module9</string>
+         <string>class com.microchip.mcc.melody.script.module.ScriptModule</string>
+      </entry>
+      <entry>
+         <string>motorBench™ Development Suite</string>
+         <string>class com.microchip.mcc.motorbench.core.MotorBenchCore</string>
+      </entry>
+   </usedClasses>
+   <usedLibraries class="java.util.ArrayList">
+      <ILibraryFile class="com.microchip.mcc.core.library.BaseLibraryFile" libraryClass="com.microchip.mcc.melody.Library" version="2.10.1"/>
+      <ILibraryFile class="com.microchip.mcc.core.library.BaseLibraryFile" libraryClass="com.microchip.mcc.motorbench.MotorBenchLibrary" version="2.55.0"/>
+   </usedLibraries>
+   <tokenMap class="java.util.TreeMap">
+      <entry>
+         <key class="com.microchip.mcc.core.tokenManager.CustomKey" moduleName="Application Builder" name="state"/>
+         <value>{&quot;userAddedModules&quot;:[&quot;module68&quot;,&quot;module48&quot;,&quot;module0&quot;],&quot;version&quot;:&quot;CURRENT&quot;,&quot;modules&quot;:{&quot;module48&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/can-fd-driver&quot;,&quot;imports&quot;:{&quot;can_fd_basic&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;can-fd-interface&quot;,&quot;version&quot;:&quot;^1.1.1&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module8&quot;,&quot;exportId&quot;:&quot;can_basic&quot;}},&quot;device_meta&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;device-meta&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;meta&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{&quot;main&quot;:{&quot;software&quot;:{&quot;customName&quot;:&quot;CAN_FD&quot;},&quot;clockSettings&quot;:{&quot;requestedSpeed&quot;:&quot;40.00 MHz&quot;},&quot;nominalBitRateSetting&quot;:{&quot;nominalBitRate&quot;:&quot;500 Kbps&quot;},&quot;dataBitRateSetting&quot;:{&quot;enableDataBitRateSetting&quot;:true,&quot;dataBitRate&quot;:&quot;2 Mbps&quot;,&quot;dataSamplePoint&quot;:&quot;75%&quot;},&quot;fifoSetting&quot;:{&quot;fifoTable&quot;:[{&quot;rowId&quot;:0.0,&quot;uid&quot;:&quot;dynamicRow_0&quot;,&quot;enable&quot;:true},{&quot;rowId&quot;:1.0,&quot;uid&quot;:&quot;dynamicRow_1&quot;,&quot;enable&quot;:true,&quot;customName&quot;:&quot;TX_FIFO&quot;,&quot;depth&quot;:&quot;8&quot;,&quot;payload&quot;:&quot;32&quot;},{&quot;rowId&quot;:2.0,&quot;uid&quot;:&quot;dynamicRow_2&quot;,&quot;enable&quot;:true,&quot;customName&quot;:&quot;RX_FIFO&quot;,&quot;depth&quot;:&quot;8&quot;,&quot;payload&quot;:&quot;32&quot;,&quot;operation&quot;:&quot;RX&quot;}]},&quot;generalSetting&quot;:{&quot;errorInterruptDriven&quot;:true}}}},&quot;module21&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/mcp802x-plib&quot;,&quot;imports&quot;:{&quot;device_meta&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;device-meta&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;meta&quot;}},&quot;pin_standard&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;pin-standard&quot;,&quot;version&quot;:&quot;^0.1.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module110&quot;,&quot;exportId&quot;:&quot;pin-standard&quot;}},&quot;mcp8021_v1&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;mcp8021_v1&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;MCP8021&quot;}},&quot;initializer_system&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;initializer-system&quot;,&quot;version&quot;:&quot;^0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module106&quot;,&quot;exportId&quot;:&quot;initializer_system&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{}},&quot;module119&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/pic24-dspic33-pwm-pc-upb&quot;,&quot;imports&quot;:{&quot;pin_standard&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;pin-standard&quot;,&quot;version&quot;:&quot;^0.1.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module110&quot;,&quot;exportId&quot;:&quot;pin-standard&quot;}},&quot;device_meta&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;device-meta&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;meta&quot;}},&quot;clock_16bit_interface&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;clock-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module111&quot;,&quot;exportId&quot;:&quot;clock_16bit_interface&quot;}},&quot;pwm_pc_upb_v1&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;pwm_pc_upb_v1&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;PWM&quot;}},&quot;system_16bit_initializer&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;system-16bit-initializer&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module106&quot;,&quot;exportId&quot;:&quot;system_16bit_initializer&quot;}},&quot;interrupt_service&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;interrupt-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module108&quot;,&quot;exportId&quot;:&quot;interrupt_16bit_interface&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{&quot;main&quot;:{&quot;hide&quot;:{&quot;pwm1-hPinData&quot;:{&quot;RB14&quot;:{&quot;cname&quot;:&quot;IO_RB14&quot;}},&quot;pwm1-lPinData&quot;:{&quot;RB15&quot;:{&quot;cname&quot;:&quot;IO_RB15&quot;}},&quot;pwm3-hPinData&quot;:{&quot;RB10&quot;:{&quot;cname&quot;:&quot;IO_RB10&quot;}},&quot;pwm3-lPinData&quot;:{&quot;RB11&quot;:{&quot;cname&quot;:&quot;IO_RB11&quot;}},&quot;pwm4-hPinData&quot;:{&quot;RD1&quot;:{&quot;cname&quot;:&quot;IO_RD1&quot;}},&quot;pwm4-lPinData&quot;:{&quot;RD0&quot;:{&quot;cname&quot;:&quot;IO_RD0&quot;}},&quot;pwm4hPinData&quot;:{},&quot;pwm4lPinData&quot;:{}}}}},&quot;module137&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/wdt-16bit-driver&quot;,&quot;imports&quot;:{&quot;wdt_16bit_interface&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;wdt-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.1&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module121&quot;,&quot;exportId&quot;:&quot;wdt_16bit_interface&quot;}},&quot;device_meta&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;device-meta&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;meta&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{}},&quot;module115&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/pic24-dspic33-mccp-upb&quot;,&quot;imports&quot;:{&quot;pin_standard&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;pin-standard&quot;,&quot;version&quot;:&quot;^0.1.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module110&quot;,&quot;exportId&quot;:&quot;pin-standard&quot;}},&quot;device_meta&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;device-meta&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;meta&quot;}},&quot;clock_16bit_interface&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;clock-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module111&quot;,&quot;exportId&quot;:&quot;clock_16bit_interface&quot;}},&quot;system_16bit_initializer&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;system-16bit-initializer&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module106&quot;,&quot;exportId&quot;:&quot;system_16bit_initializer&quot;}},&quot;ccp_mccp_upb_v1&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;ccp_mccp_upb_v1&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;SCCP1&quot;}},&quot;interrupt_service&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;interrupt-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module108&quot;,&quot;exportId&quot;:&quot;interrupt_16bit_interface&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{}},&quot;module68&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/external-interrupt-driver&quot;,&quot;imports&quot;:{&quot;ext_interrupt_interface&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;ext-interrupt-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module22&quot;,&quot;exportId&quot;:&quot;ext_interrupt_interface&quot;}},&quot;device_meta&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;device-meta&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;meta&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{}},&quot;module23&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/mcp802x-driver&quot;,&quot;imports&quot;:{&quot;mcp802x&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;mcp802x-interface&quot;,&quot;version&quot;:&quot;1.3.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module21&quot;,&quot;exportId&quot;:&quot;mcp802x&quot;}},&quot;uart_basic&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;uart-basic&quot;,&quot;version&quot;:&quot;^6.0.1&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module9&quot;,&quot;exportId&quot;:&quot;uart_basic&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{&quot;main&quot;:{&quot;software&quot;:{&quot;timerDependencyEnable&quot;:false}}}},&quot;module22&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/pic24-dspic33-ext-interrupt&quot;,&quot;imports&quot;:{&quot;device_meta&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;device-meta&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;meta&quot;}},&quot;pin_standard&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;pin-standard&quot;,&quot;version&quot;:&quot;^0.1.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module110&quot;,&quot;exportId&quot;:&quot;pin-standard&quot;}},&quot;int_16bit_v3&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;int_16bit_v3&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;EXT_INT&quot;}},&quot;system_16bit_initializer&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;system-16bit-initializer&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module106&quot;,&quot;exportId&quot;:&quot;system_16bit_initializer&quot;}},&quot;interrupt_service&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;interrupt-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module108&quot;,&quot;exportId&quot;:&quot;interrupt_16bit_interface&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{&quot;main&quot;:{&quot;interrupt&quot;:{&quot;int0&quot;:false,&quot;int1&quot;:true}}}},&quot;module110&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/pin-content-processor&quot;,&quot;imports&quot;:{&quot;device-meta&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;device-meta&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;meta&quot;}},&quot;pin-architecture&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;pin-architecture&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module109&quot;,&quot;exportId&quot;:&quot;pin-architecture&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{&quot;saved&quot;:{&quot;meta&quot;:{&quot;module&quot;:&quot;module0&quot;},&quot;userEditedData&quot;:{&quot;inputPPSState&quot;:{&quot;module22&quot;:{&quot;EXT_INT&quot;:{&quot;INT1&quot;:&quot;RD11&quot;}},&quot;module131&quot;:{&quot;SCCP2&quot;:{&quot;ICM2&quot;:&quot;RD11&quot;}}}},&quot;rows&quot;:{}}}},&quot;module111&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/pic24-dspic33-clock-sib&quot;,&quot;imports&quot;:{&quot;device_meta&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;device-meta&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;meta&quot;}},&quot;pin_standard&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;pin-standard&quot;,&quot;version&quot;:&quot;^0.1.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module110&quot;,&quot;exportId&quot;:&quot;pin-standard&quot;}},&quot;clk_sib_v12&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;clk_sib_v12&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;INTERNAL OSCILLATOR&quot;}},&quot;system_16bit_initializer&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;system-16bit-initializer&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module106&quot;,&quot;exportId&quot;:&quot;system_16bit_initializer&quot;}},&quot;config_16bit_interface&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;config-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module107&quot;,&quot;exportId&quot;:&quot;config_16bit_interface&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{}},&quot;module112&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/clock-16bit-driver&quot;,&quot;imports&quot;:{&quot;device_meta&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;device-meta&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;meta&quot;}},&quot;clock_16bit_config_interface&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;clock-16bit-config-interface&quot;,&quot;version&quot;:&quot;^1.1.5&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module111&quot;,&quot;exportId&quot;:&quot;clock_16bit_config_interface&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{&quot;main&quot;:{&quot;refClock&quot;:{&quot;refClockEnable&quot;:true},&quot;canfdClock&quot;:{&quot;canfdClockSource&quot;:&quot;FVCO/2&quot;}}}},&quot;module113&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/pic24-dspic33-tmr-class-upb&quot;,&quot;imports&quot;:{&quot;pin_standard&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;pin-standard&quot;,&quot;version&quot;:&quot;^0.1.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module110&quot;,&quot;exportId&quot;:&quot;pin-standard&quot;}},&quot;tmr_classa_upb_v1&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;tmr_classa_upb_v1&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;TMR1&quot;}},&quot;clock_16bit_interface&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;clock-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module111&quot;,&quot;exportId&quot;:&quot;clock_16bit_interface&quot;}},&quot;system_16bit_initializer&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;system-16bit-initializer&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module106&quot;,&quot;exportId&quot;:&quot;system_16bit_initializer&quot;}},&quot;interrupt_service&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;interrupt-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module108&quot;,&quot;exportId&quot;:&quot;interrupt_16bit_interface&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{}},&quot;module131&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/pic24-dspic33-mccp-upb&quot;,&quot;imports&quot;:{&quot;pin_standard&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;pin-standard&quot;,&quot;version&quot;:&quot;^0.1.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module110&quot;,&quot;exportId&quot;:&quot;pin-standard&quot;}},&quot;device_meta&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;device-meta&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;meta&quot;}},&quot;clock_16bit_interface&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;clock-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module111&quot;,&quot;exportId&quot;:&quot;clock_16bit_interface&quot;}},&quot;system_16bit_initializer&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;system-16bit-initializer&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module106&quot;,&quot;exportId&quot;:&quot;system_16bit_initializer&quot;}},&quot;ccp_mccp_upb_v1&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;ccp_mccp_upb_v1&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;SCCP2&quot;}},&quot;interrupt_service&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;interrupt-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module108&quot;,&quot;exportId&quot;:&quot;interrupt_16bit_interface&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{&quot;main&quot;:{&quot;clockSetting&quot;:{&quot;clockSourceSelected&quot;:&quot;FOSC&quot;}}}},&quot;module9&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/pic24-dspic33-uart-protocol-upb&quot;,&quot;imports&quot;:{&quot;pin_standard&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;pin-standard&quot;,&quot;version&quot;:&quot;^0.1.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module110&quot;,&quot;exportId&quot;:&quot;pin-standard&quot;}},&quot;device_meta&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;device-meta&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;meta&quot;}},&quot;uart_protocol_upb_v1&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;uart_protocol_upb_v1&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;UART3&quot;}},&quot;clock_16bit_interface&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;clock-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module111&quot;,&quot;exportId&quot;:&quot;clock_16bit_interface&quot;}},&quot;system_16bit_initializer&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;system-16bit-initializer&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module106&quot;,&quot;exportId&quot;:&quot;system_16bit_initializer&quot;}},&quot;interrupt_service&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;interrupt-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module108&quot;,&quot;exportId&quot;:&quot;interrupt_16bit_interface&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{}},&quot;scf-adapter/importing:motorBench Development Suite:MotorBenchCore&quot;:{&quot;scriptId&quot;:&quot;scf-adapter/importing:motorBench Development Suite:MotorBenchCore&quot;,&quot;imports&quot;:{&quot;motorClock&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;clock-16bit-drv-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module112&quot;,&quot;exportId&quot;:&quot;clock_16bit_drv_interface&quot;}},&quot;motorIcd&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;icd-drv-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module140&quot;,&quot;exportId&quot;:&quot;icd_drv_interface&quot;}},&quot;motorWDT&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;wdt-16bit-drv-interface&quot;,&quot;version&quot;:&quot;0.1.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module137&quot;,&quot;exportId&quot;:&quot;wdt_16bit_drv_interface&quot;}},&quot;motorPWM&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;pwm-motor-control&quot;,&quot;version&quot;:&quot;^2.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module119&quot;,&quot;exportId&quot;:&quot;pwm_motor_control&quot;}},&quot;motorCMP&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;cmp-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module13&quot;,&quot;exportId&quot;:&quot;cmp_interface&quot;}},&quot;motorMainInit&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;initializer-main&quot;,&quot;version&quot;:&quot;^0.3.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module106&quot;,&quot;exportId&quot;:&quot;initializer_main&quot;}},&quot;motorOpAmp&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;opamp-interface&quot;,&quot;version&quot;:&quot;^1.1.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module31&quot;,&quot;exportId&quot;:&quot;opamp_interface&quot;}},&quot;motorGpio&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;pin-standard&quot;,&quot;version&quot;:&quot;^0.1.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module110&quot;,&quot;exportId&quot;:&quot;pin-standard&quot;}},&quot;motorConfigBits&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;config-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module107&quot;,&quot;exportId&quot;:&quot;config_16bit_interface&quot;}},&quot;TIMER2&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;timer-periodic&quot;,&quot;version&quot;:&quot;^2.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module113&quot;,&quot;exportId&quot;:&quot;timer_periodic&quot;}},&quot;TIMER1&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;timer-periodic&quot;,&quot;version&quot;:&quot;^2.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module115&quot;,&quot;exportId&quot;:&quot;basic_ccp&quot;}},&quot;motorUART&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;uart-basic-drv-interface&quot;,&quot;version&quot;:&quot;^2.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module33&quot;,&quot;exportId&quot;:&quot;uart_basic_drv_interface&quot;}},&quot;motorADC&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;adc-multicore-drv-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module149&quot;,&quot;exportId&quot;:&quot;adc_multicore_drv_interface&quot;}},&quot;motorMCP802x&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;mcp802x-drv-interface&quot;,&quot;version&quot;:&quot;1.4.1&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module23&quot;,&quot;exportId&quot;:&quot;mcp802x_drv&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]}},&quot;module8&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/pic24-dspic33-can-fd-upb&quot;,&quot;imports&quot;:{&quot;canfd_clock&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;canfd-clock-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module112&quot;,&quot;exportId&quot;:&quot;canfd_clock&quot;}},&quot;pin_standard&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;pin-standard&quot;,&quot;version&quot;:&quot;^0.1.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module110&quot;,&quot;exportId&quot;:&quot;pin-standard&quot;}},&quot;system_16bit_initializer&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;system-16bit-initializer&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module106&quot;,&quot;exportId&quot;:&quot;system_16bit_initializer&quot;}},&quot;interrupt_service&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;interrupt-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module108&quot;,&quot;exportId&quot;:&quot;interrupt_16bit_interface&quot;}},&quot;can_fd_upb_v2&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;can_fd_upb_v2&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;CAN1&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{}},&quot;module16&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/pic24-dspic33-uart-protocol-upb&quot;,&quot;imports&quot;:{&quot;pin_standard&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;pin-standard&quot;,&quot;version&quot;:&quot;^0.1.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module110&quot;,&quot;exportId&quot;:&quot;pin-standard&quot;}},&quot;device_meta&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;device-meta&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;meta&quot;}},&quot;uart_protocol_upb_v1&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;uart_protocol_upb_v1&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;UART2&quot;}},&quot;clock_16bit_interface&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;clock-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module111&quot;,&quot;exportId&quot;:&quot;clock_16bit_interface&quot;}},&quot;system_16bit_initializer&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;system-16bit-initializer&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module106&quot;,&quot;exportId&quot;:&quot;system_16bit_initializer&quot;}},&quot;interrupt_service&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;interrupt-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module108&quot;,&quot;exportId&quot;:&quot;interrupt_16bit_interface&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{}},&quot;module0&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/ic-driver&quot;,&quot;imports&quot;:{&quot;device_meta&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;device-meta&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;meta&quot;}},&quot;ic_basic&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;ic-basic&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module131&quot;,&quot;exportId&quot;:&quot;basic_ccp&quot;,&quot;label&quot;:&quot;SCCP2&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[&quot;ic_basic&quot;]},&quot;payload&quot;:{&quot;main&quot;:{&quot;dependencySelector&quot;:{&quot;depSelector&quot;:&quot;SCCP2&quot;},&quot;hardwareConfiguration&quot;:{&quot;inputCaptureMode&quot;:&quot;Every falling edge&quot;,&quot;inputCaptureTriggerOperation&quot;:&quot;Trigger&quot;,&quot;interruptDriven&quot;:true,&quot;syncTrigSources&quot;:&quot;External Interrupt INT1&quot;},&quot;software&quot;:{&quot;customName&quot;:&quot;DSHOT_CAPTURE&quot;}}}},&quot;module107&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/dspic33-configuration-bits&quot;,&quot;imports&quot;:{&quot;dspic33_configuration_bits&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;dspic33_configuration_bits&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;Configuration Bits&quot;}},&quot;device_meta&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;device-meta&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;meta&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{}},&quot;module129&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/pic24-dspic33-reset&quot;,&quot;imports&quot;:{&quot;rst_sib_v2&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;rst_sib_v2&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;RESET&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{}},&quot;module108&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/pic24-dspic33-interrupt&quot;,&quot;imports&quot;:{&quot;int_16bit_core_v3&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;int_16bit_core_v3&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;INTERRUPT CORE&quot;}},&quot;config_bit&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;config-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module107&quot;,&quot;exportId&quot;:&quot;config_16bit_interface&quot;}},&quot;system_16bit_initializer&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;system-16bit-initializer&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module106&quot;,&quot;exportId&quot;:&quot;system_16bit_initializer&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{}},&quot;module31&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/pic24-dspic33-opamp-ctrl-upb&quot;,&quot;imports&quot;:{&quot;pin_standard&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;pin-standard&quot;,&quot;version&quot;:&quot;^0.1.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module110&quot;,&quot;exportId&quot;:&quot;pin-standard&quot;}},&quot;system_16bit_initializer&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;system-16bit-initializer&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module106&quot;,&quot;exportId&quot;:&quot;system_16bit_initializer&quot;}},&quot;amp_pad_opamp_ctrl_upb_v1&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;amp_pad_opamp_ctrl_upb_v1&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;OPA&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{}},&quot;module109&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/pic24-dspic33-pin-manager&quot;,&quot;imports&quot;:{&quot;pic24-dspic33-pin-manager&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;pic24-dspic33-pin-manager&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;Pin Manager&quot;}},&quot;device-meta&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;device-meta&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;meta&quot;}},&quot;interrupt-16bit-interface&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;interrupt-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module108&quot;,&quot;exportId&quot;:&quot;interrupt_16bit_interface&quot;}},&quot;system-16bit-initializer&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;system-16bit-initializer&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module106&quot;,&quot;exportId&quot;:&quot;system_16bit_initializer&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{&quot;adapterdata&quot;:{&quot;pps&quot;:{&quot;data&quot;:{&quot;EXT_INT&quot;:{&quot;INT1&quot;:&quot;RD11&quot;},&quot;SCCP&quot;:{&quot;ICM2&quot;:&quot;RD11&quot;},&quot;SCCP2&quot;:{&quot;ICM2&quot;:&quot;RD11&quot;}},&quot;users&quot;:{&quot;module22&quot;:{&quot;mod_name&quot;:&quot;EXT_INT&quot;},&quot;module131&quot;:{&quot;mod_name&quot;:&quot;SCCP2&quot;}}}}}},&quot;module125&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/pic24-dspic33-adc-multicore&quot;,&quot;imports&quot;:{&quot;pin_standard&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;pin-standard&quot;,&quot;version&quot;:&quot;^0.1.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module110&quot;,&quot;exportId&quot;:&quot;pin-standard&quot;}},&quot;device_meta&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;device-meta&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;meta&quot;}},&quot;adc_pc_ctrl_upb_v1&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;adc_pc_ctrl_upb_v1&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;ADC1&quot;}},&quot;clock_16bit_interface&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;clock-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module111&quot;,&quot;exportId&quot;:&quot;clock_16bit_interface&quot;}},&quot;system_16bit_initializer&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;system-16bit-initializer&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module106&quot;,&quot;exportId&quot;:&quot;system_16bit_initializer&quot;}},&quot;interrupt_service&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;interrupt-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module108&quot;,&quot;exportId&quot;:&quot;interrupt_16bit_interface&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{}},&quot;module13&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/pic24-dspic33-cmp-dac&quot;,&quot;imports&quot;:{&quot;pin_standard&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;pin-standard&quot;,&quot;version&quot;:&quot;^0.1.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module110&quot;,&quot;exportId&quot;:&quot;pin-standard&quot;}},&quot;device_meta&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;device-meta&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;meta&quot;}},&quot;clock_16bit_interface&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;clock-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module111&quot;,&quot;exportId&quot;:&quot;clock_16bit_interface&quot;}},&quot;dac_pdm_nbit_upb_v1&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;dac_pdm_nbit_upb_v1&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;CMP1&quot;}},&quot;system_16bit_initializer&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;system-16bit-initializer&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module106&quot;,&quot;exportId&quot;:&quot;system_16bit_initializer&quot;}},&quot;interrupt_service&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;interrupt-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module108&quot;,&quot;exportId&quot;:&quot;interrupt_16bit_interface&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{}},&quot;module149&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/adc-multicore-driver&quot;,&quot;imports&quot;:{&quot;device_meta&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;device-meta&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;meta&quot;}},&quot;adc_multicore&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;adc-multicore&quot;,&quot;version&quot;:&quot;^2.1.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module125&quot;,&quot;exportId&quot;:&quot;adc_multicore&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{}},&quot;module127&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/pic24-dspic33-dmt-upb&quot;,&quot;imports&quot;:{&quot;wdt_dmt_upb_v1&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;wdt_dmt_upb_v1&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;DMT&quot;}},&quot;system_16bit_initializer&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;system-16bit-initializer&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module106&quot;,&quot;exportId&quot;:&quot;system_16bit_initializer&quot;}},&quot;interrupt_service&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;interrupt-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module108&quot;,&quot;exportId&quot;:&quot;interrupt_16bit_interface&quot;}},&quot;config_16bit_interface&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;config-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module107&quot;,&quot;exportId&quot;:&quot;config_16bit_interface&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{}},&quot;module106&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/main-16bit-manager&quot;,&quot;imports&quot;:{&quot;device_meta&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;device-meta&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;meta&quot;}},&quot;main&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;main-16bit-manager&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;MAIN MANAGER&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{}},&quot;module33&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/uart-driver&quot;,&quot;imports&quot;:{&quot;device_meta&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;device-meta&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;meta&quot;}},&quot;uart_basic&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;uart-basic&quot;,&quot;version&quot;:&quot;^6.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module16&quot;,&quot;exportId&quot;:&quot;uart_basic&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{}},&quot;module121&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/pic24-dspic33-wdt-upb-v1&quot;,&quot;imports&quot;:{&quot;wdt_upb_16bit_v1&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;wdt_upb_16bit_v1&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;WATCHDOG&quot;}},&quot;clock_16bit_interface&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;clock-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module111&quot;,&quot;exportId&quot;:&quot;clock_16bit_interface&quot;}},&quot;config_16bit_interface&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;config-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module107&quot;,&quot;exportId&quot;:&quot;config_16bit_interface&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{}},&quot;module146&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/dmt-16bit-driver&quot;,&quot;imports&quot;:{&quot;device_meta&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;device-meta&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;meta&quot;}},&quot;dmt_16bit_interface&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;dmt-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module127&quot;,&quot;exportId&quot;:&quot;dmt_16bit_interface&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{}},&quot;module140&quot;:{&quot;scriptId&quot;:&quot;@mchp-mcc/icd-16bit-driver&quot;,&quot;imports&quot;:{&quot;icd_v7&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;icd_v7&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;ICD&quot;}},&quot;device_meta&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;device-meta&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;mccDevice&quot;,&quot;exportId&quot;:&quot;meta&quot;}},&quot;pin_standard&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;pin-standard&quot;,&quot;version&quot;:&quot;^0.1.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module110&quot;,&quot;exportId&quot;:&quot;pin-standard&quot;}},&quot;config_16bit_interface&quot;:{&quot;interfaceId&quot;:{&quot;name&quot;:&quot;config-16bit-interface&quot;,&quot;version&quot;:&quot;^1.0.0&quot;},&quot;handle&quot;:{&quot;providerId&quot;:&quot;module107&quot;,&quot;exportId&quot;:&quot;config_16bit_interface&quot;}}},&quot;framewSpecificState&quot;:{&quot;userEditedImports&quot;:[]},&quot;payload&quot;:{}}},&quot;content&quot;:{&quot;@mchp-mcc/pic-16bit&quot;:&quot;5.14.0&quot;,&quot;@mchp-mcc/ic-driver&quot;:&quot;1.0.7&quot;,&quot;@mchp-mcc/clock-16bit-driver&quot;:&quot;1.2.1&quot;,&quot;@mchp-mcc/pic24-dspic33-dmt-upb&quot;:&quot;1.1.4&quot;,&quot;@mchp-mcc/pic24-dspic33-clock-sib&quot;:&quot;1.4.6&quot;,&quot;@mchp-mcc/dmt-16bit-driver&quot;:&quot;1.0.8&quot;,&quot;@mchp-mcc/main-16bit-manager&quot;:&quot;1.1.4&quot;,&quot;@mchp-mcc/dspic33-configuration-bits&quot;:&quot;1.2.5&quot;,&quot;@mchp-mcc/pin-content-processor&quot;:&quot;3.11.0&quot;,&quot;@mchp-mcc/pic24-dspic33-wdt-upb-v1&quot;:&quot;1.2.3&quot;,&quot;@mchp-mcc/icd-16bit-driver&quot;:&quot;1.0.3&quot;,&quot;@mchp-mcc/pic24-dspic33-interrupt&quot;:&quot;1.4.3&quot;,&quot;@mchp-mcc/pic24-dspic33-mccp-upb&quot;:&quot;1.6.6&quot;,&quot;@mchp-mcc/can-fd-driver&quot;:&quot;1.2.2&quot;,&quot;@mchp-mcc/pic24-dspic33-pin-manager&quot;:&quot;1.4.1&quot;,&quot;@mchp-mcc/mcp802x-plib&quot;:&quot;1.2.0&quot;,&quot;@mchp-mcc/wdt-16bit-driver&quot;:&quot;1.0.10&quot;,&quot;@mchp-mcc/pic24-dspic33-reset&quot;:&quot;1.1.3&quot;,&quot;@mchp-mcc/external-interrupt-driver&quot;:&quot;1.1.2&quot;,&quot;@mchp-mcc/pic24-dspic33-opamp-ctrl-upb&quot;:&quot;1.4.6&quot;,&quot;@mchp-mcc/pic24-dspic33-pwm-pc-upb&quot;:&quot;2.5.4&quot;,&quot;@mchp-mcc/pic24-dspic33-adc-multicore&quot;:&quot;2.4.6&quot;,&quot;@mchp-mcc/pic24-dspic33-can-fd-upb&quot;:&quot;1.7.0&quot;,&quot;@mchp-mcc/mcp802x-driver&quot;:&quot;1.2.0&quot;,&quot;@mchp-mcc/adc-multicore-driver&quot;:&quot;2.1.5&quot;,&quot;@mchp-mcc/pic24-dspic33-tmr-class-upb&quot;:&quot;1.5.7&quot;,&quot;@mchp-mcc/uart-driver&quot;:&quot;1.10.3&quot;,&quot;@mchp-mcc/pic24-dspic33-uart-protocol-upb&quot;:&quot;1.5.4&quot;,&quot;@mchp-mcc/pic24-dspic33-cmp-dac&quot;:&quot;1.4.5&quot;,&quot;@mchp-mcc/pic24-dspic33-ext-interrupt&quot;:&quot;2.2.3&quot;}}</value>
+      </entry>
+      <entry>
+         <key class="com.microchip.mcc.core.tokenManager.CustomKey" moduleName="AutotuningComponent" name="component"/>
+         <value>&lt;autotuningState&gt;
+   &lt;handle&gt;New Autotuning&lt;/handle&gt;
+   &lt;current&gt;
+      &lt;margin&gt;80.0&lt;/margin&gt;
+      &lt;lag&gt;45.0&lt;/lag&gt;
+   &lt;/current&gt;
+   &lt;velocity&gt;
+      &lt;margin&gt;65.0&lt;/margin&gt;
+      &lt;lag&gt;10.0&lt;/lag&gt;
+   &lt;/velocity&gt;
+   &lt;version&gt;2.15&lt;/version&gt;
+&lt;/autotuningState&gt;</value>
+      </entry>
+      <entry>
+         <key class="com.microchip.mcc.core.tokenManager.CustomKey" moduleName="ConstantLoad" name="component"/>
+         <value>&lt;constantLoadState&gt;
+   &lt;handle&gt;Constant Load&lt;/handle&gt;
+   &lt;version&gt;2.15&lt;/version&gt;
+&lt;/constantLoadState&gt;</value>
+      </entry>
+      <entry>
+         <key class="com.microchip.mcc.core.tokenManager.CustomKey" moduleName="Customize" name="component"/>
+         <value>{&quot;config&quot;:{&quot;ui&quot;:{&quot;content&quot;:{&quot;current_measure-method&quot;:&quot;dual_channel&quot;,&quot;current_measure-single_channel-minimumTime&quot;:2.0,&quot;current_measure-single_channel-sampleDelay&quot;:0.0,&quot;current_measure-opamp-full_input_range&quot;:true,&quot;current_measure-offset_cal-range&quot;:0.04,&quot;estimator-type&quot;:&quot;atpll&quot;,&quot;estimator-active-pll&quot;:false,&quot;estimator-active-smo&quot;:false,&quot;estimator-active-qei&quot;:false,&quot;estimator-active-atpll&quot;:true,&quot;estimator-active-zsmt&quot;:false,&quot;estimator-active-ideal&quot;:false,&quot;operation-min_velocity_ratio&quot;:0.25,&quot;operation-startup_velocity_ratio&quot;:0.2744,&quot;operation-max_velocity_ratio&quot;:1.25,&quot;operation-fullscale_base_ratio&quot;:1.5,&quot;operation-outer_loop_type&quot;:&quot;velocity&quot;,&quot;operation-saliency-threshold&quot;:1.25,&quot;operation-slewrate-accel&quot;:0.5,&quot;operation-slewrate-decel&quot;:1.0,&quot;operation-dyn_current_type&quot;:&quot;none&quot;,&quot;operation-stopping-type&quot;:&quot;minimal_impact&quot;,&quot;operation-stopping-closed_loop_parameters-speed&quot;:0.05,&quot;operation-stopping-closed_loop_parameters-time&quot;:0.5,&quot;operation-stopping-coastdown-end_velocity&quot;:0.05,&quot;operation-stopping-coastdown-time&quot;:1.2,&quot;fault_inject-get_tf-div0&quot;:false,&quot;fault_inject-get_tf-missing_data&quot;:false,&quot;fault_inject-get_tf-raise_value_error&quot;:false,&quot;fault_inject-get_tf-raise_custom_error&quot;:false,&quot;fault_inject-tf-tf_null&quot;:false,&quot;fault_inject-tf-tf_jy&quot;:false,&quot;fault_inject-tf-tf_jyex&quot;:false,&quot;fault_inject-tf-div0&quot;:false,&quot;fault_inject-tf-tau&quot;:0.0,&quot;flux_control-method&quot;:&quot;none&quot;,&quot;flux_control-eqn_based-ilimit-region_type&quot;:&quot;quadratic&quot;,&quot;flux_control-eqn_based-ilimit-id_limit&quot;:0.7,&quot;flux_control-eqn_based-ilimit-iq_limit&quot;:0.95,&quot;flux_control-eqn_based-fluxweak_enable&quot;:false,&quot;flux_control-eqn_based-fw-vdq_limit&quot;:0.95,&quot;flux_control-eqn_based-mtpa_enable&quot;:false,&quot;deadtimecomp-method&quot;:&quot;none&quot;,&quot;deadtimecomp-perphase-current_sign_band&quot;:0.02,&quot;deadtimecomp-perphase-forward_gain&quot;:0.0,&quot;deadtimecomp-perphase-feedback_gain&quot;:0.0,&quot;fault_detect-margin_uv&quot;:4.0,&quot;fault_detect-margin_ov&quot;:2.0,&quot;fault_detect-stall_detect_enable&quot;:false,&quot;startup-Istartup&quot;:0.3,&quot;startup-t_rampup&quot;:25.0,&quot;startup-t_align&quot;:0.0,&quot;startup-min_total_accel_time&quot;:250.0,&quot;startup-torque_scale_accel&quot;:0.15,&quot;startup-torque_scale_slow_accel&quot;:0.2,&quot;startup-t_hold&quot;:0.0,&quot;startup-omega0&quot;:0.2,&quot;startup-theta_converge_rate&quot;:1.0,&quot;startup-method&quot;:&quot;weathervane&quot;,&quot;startup-damping-Imax&quot;:0.133,&quot;startup-damping-gainmax&quot;:40.0,&quot;startup-damping-omega_min&quot;:0.4,&quot;overmodulation-vd_limit&quot;:1.0,&quot;overmodulation-vq_limit&quot;:1.15,&quot;overmodulation-include_duty_clipping&quot;:true,&quot;atpll-tau1&quot;:0.075,&quot;atpll-tau2&quot;:2.19,&quot;atpll-kp&quot;:1.9,&quot;atpll-ki&quot;:30.0,&quot;pll-tau&quot;:2.19,&quot;pll-omega1&quot;:116.5,&quot;pll-velocity_filter_threshold&quot;:1.0,&quot;smo-velocity_loop_cutoff&quot;:0.3,&quot;encoder-lines&quot;:250.0,&quot;encoder-index_present&quot;:false,&quot;encoder-tracking_loop-tau&quot;:1.5,&quot;encoder-qei_sync-method&quot;:&quot;align&quot;,&quot;encoder-qei_sync-align-t_align&quot;:0.5,&quot;encoder-qei_sync-align-angle_shift&quot;:30.0,&quot;encoder-qei_sync-align-angle_init&quot;:-30.0,&quot;encoder-qei_sync-align_sweep-sweep_rate_pow&quot;:1.0,&quot;encoder-qei_sync-align_sweep-setup_angle&quot;:45.0,&quot;encoder-qei_sync-pullout-pullout_slip&quot;:0.117,&quot;zsmt-excitation-kV&quot;:0.12,&quot;zsmt-excitation-kI&quot;:0.1,&quot;zsmt-pll-zeta&quot;:1.5,&quot;zsmt-pll-tau&quot;:10.0,&quot;zsmt-pll-tau_lpf&quot;:0.0,&quot;zsmt-pll-execution_divider&quot;:2.0,&quot;zsmt-startup-align_delay&quot;:1.0,&quot;zsmt-startup-pll_lock_time&quot;:1.0,&quot;zsmt-startup-speed_limit&quot;:0.015,&quot;zsmt-startup-current_limit&quot;:0.3,&quot;zsmt-startup-probe_current&quot;:0.3,&quot;zsmt-startup-probe_duration&quot;:10.0,&quot;zsmt-startup-probe_slew_time&quot;:1.5,&quot;zsmt-startup-probe_blanking_time&quot;:4.0,&quot;zsmt-hybrid-type&quot;:&quot;minotaur&quot;,&quot;zsmt-minotaur-voltage_limit-vd&quot;:0.45,&quot;zsmt-minotaur-voltage_limit-vq&quot;:0.78,&quot;zsmt-minotaur-converge-angle&quot;:10.0,&quot;zsmt-minotaur-converge-duration&quot;:2.0,&quot;zsmt-minotaur-velocity_threshold-slow&quot;:0.15,&quot;zsmt-minotaur-velocity_threshold-transition&quot;:0.2,&quot;zsmt-minotaur-velocity_threshold-fast&quot;:0.25,&quot;zsmt-angle_correction-current_gain&quot;:0.0,&quot;dyn_current1-peak_factor&quot;:1.0,&quot;dyn_current1-horizon_factor&quot;:1.05,&quot;dyn_current1-tau&quot;:5.0,&quot;dyn_current1-nsamples&quot;:128.0,&quot;voltage_outerloop-tau_lpf&quot;:2.0,&quot;voltage_outerloop-Kp&quot;:0.1,&quot;voltage_outerloop-tau&quot;:100.0,&quot;mcapi-isSquaredTau&quot;:1.0,&quot;mcapi-iqTau&quot;:1.0,&quot;mcapi-adcIsrUserFunctions_enable&quot;:false,&quot;board_service-uiServiceTiming&quot;:1.0,&quot;board_service-uiButtonDebounceTime&quot;:7.0,&quot;board_service-uiButtonLongPressTime&quot;:2.5,&quot;test_harness-perturbation_asymmetric&quot;:false,&quot;test_harness-codegen-test_harness&quot;:true,&quot;test_harness-codegen-test_profiling&quot;:false,&quot;adc-vtempbridge&quot;:false,&quot;adc-temp_bridge_params-threshold&quot;:50.0,&quot;adc-temp_bridge_params-tau_lpf&quot;:10.0,&quot;adc-temp_bridge_params-slewrate&quot;:4.0,&quot;adc-vabsref&quot;:false,&quot;adc-vphasea&quot;:false,&quot;adc-vphaseb&quot;:false,&quot;adc-vphasec&quot;:false,&quot;diagnostics-method&quot;:&quot;x2cscope&quot;},&quot;version&quot;:{&quot;schema&quot;:6.0,&quot;motorBench&quot;:&quot;2.55.0-dev.10&quot;,&quot;MCAF&quot;:&quot;R9&quot;},&quot;status&quot;:{&quot;valid&quot;:true}}}}</value>
+      </entry>
+      <entry>
+         <key class="com.microchip.mcc.core.tokenManager.CustomKey" moduleName="DynamicBoard" name="component"/>
+         <value>&quot;{\n  \&quot;systemParamsData\&quot;: {\n    \&quot;metadata\&quot;: {\n      \&quot;version\&quot;: 1\n    },\n    \&quot;systemParameters\&quot;: [\n      {\n        \&quot;default\&quot;: true,\n        \&quot;editable\&quot;: true,\n        \&quot;label\&quot;: \&quot;Use maximum supported CPU clock frequency (Fcy)\&quot;,\n        \&quot;name\&quot;: \&quot;setMaximumClockFrequency\&quot;,\n        \&quot;type\&quot;: \&quot;boolean\&quot;\n      },\n      {\n        \&quot;default\&quot;: 10,\n        \&quot;editable\&quot;: false,\n        \&quot;label\&quot;: \&quot;CPU clock frequency (Fcy)\&quot;,\n        \&quot;maximum\&quot;: 400,\n        \&quot;minimum\&quot;: 1,\n        \&quot;name\&quot;: \&quot;cpuClockFrequency\&quot;,\n        \&quot;type\&quot;: \&quot;integer\&quot;,\n        \&quot;unit\&quot;: \&quot;MHz\&quot;\n      },\n      {\n        \&quot;default\&quot;: \&quot;characteristics.pwm.frequency.default\&quot;,\n        \&quot;editable\&quot;: true,\n        \&quot;label\&quot;: \&quot;PWM frequency\&quot;,\n        \&quot;maximum\&quot;: \&quot;characteristics.pwm.frequency.maximum\&quot;,\n        \&quot;minimum\&quot;: \&quot;characteristics.pwm.frequency.minimum\&quot;,\n        \&quot;name\&quot;: \&quot;pwmFrequency\&quot;,\n        \&quot;type\&quot;: \&quot;float\&quot;,\n        \&quot;unit\&quot;: \&quot;kHz\&quot;\n      },\n      {\n        \&quot;default\&quot;: \&quot;characteristics.pwm.deadTime.default\&quot;,\n        \&quot;editable\&quot;: true,\n        \&quot;label\&quot;: \&quot;PWM dead time\&quot;,\n        \&quot;maximum\&quot;: \&quot;characteristics.pwm.deadTime.maximum\&quot;,\n        \&quot;minimum\&quot;: \&quot;characteristics.pwm.deadTime.minimum\&quot;,\n        \&quot;name\&quot;: \&quot;pwmDeadTime\&quot;,\n        \&quot;type\&quot;: \&quot;float\&quot;,\n        \&quot;unit\&quot;: \&quot;ns\&quot;\n      },\n      {\n        \&quot;default\&quot;: 1,\n        \&quot;editable\&quot;: false,\n        \&quot;label\&quot;: \&quot;Current control loop sampling time factor\&quot;,\n        \&quot;maximum\&quot;: \&quot;samplingTimeVelocity/2\&quot;,\n        \&quot;minimum\&quot;: 1,\n        \&quot;name\&quot;: \&quot;samplingTimeCurrent\&quot;,\n        \&quot;type\&quot;: \&quot;integer\&quot;,\n        \&quot;unit\&quot;: \&quot;Tpwm\&quot;\n      },\n      {\n        \&quot;default\&quot;: 20,\n        \&quot;editable\&quot;: true,\n        \&quot;label\&quot;: \&quot;Velocity control loop sampling time factor\&quot;,\n        \&quot;maximum\&quot;: 65535,\n        \&quot;minimum\&quot;: 20,\n        \&quot;name\&quot;: \&quot;samplingTimeVelocity\&quot;,\n        \&quot;type\&quot;: \&quot;integer\&quot;,\n        \&quot;unit\&quot;: \&quot;Tpwm\&quot;\n      },\n      {\n        \&quot;default\&quot;: \&quot;peripherals.adc.samplingTime.default\&quot;,\n        \&quot;editable\&quot;: true,\n        \&quot;label\&quot;: \&quot;ADC sampling time\&quot;,\n        \&quot;maximum\&quot;: \&quot;peripherals.adc.samplingTime.maximum\&quot;,\n        \&quot;minimum\&quot;: \&quot;peripherals.adc.samplingTime.minimum\&quot;,\n        \&quot;name\&quot;: \&quot;samplingTimeAdc\&quot;,\n        \&quot;type\&quot;: \&quot;float\&quot;,\n        \&quot;unit\&quot;: \&quot;ns\&quot;\n      },\n      {\n        \&quot;default\&quot;: \&quot;characteristics.voltage.dcLink.default\&quot;,\n        \&quot;editable\&quot;: true,\n        \&quot;label\&quot;: \&quot;Nominal DC link voltage\&quot;,\n        \&quot;maximum\&quot;: \&quot;characteristics.voltage.dcLink.maximum\&quot;,\n        \&quot;minimum\&quot;: \&quot;characteristics.voltage.dcLink.minimum\&quot;,\n        \&quot;name\&quot;: \&quot;vdcNominal\&quot;,\n        \&quot;type\&quot;: \&quot;float\&quot;,\n        \&quot;unit\&quot;: \&quot;V\&quot;\n      }\n    ]\n  },\n  \&quot;boardData\&quot;: {\n    \&quot;identification\&quot;: {\n      \&quot;id\&quot;: \&quot;cdvc-drone02\&quot;,\n      \&quot;displayName\&quot;: \&quot;dsPIC33CDVC256MP506 Drone Ref Design\&quot;,\n      \&quot;description\&quot;: \&quot;Pallas Reference Design\&quot;\n    },\n    \&quot;characteristics\&quot;: {\n      \&quot;device\&quot;: \&quot;dsPIC33CDVC256MP506\&quot;,\n      \&quot;gateDriver\&quot;: {\n        \&quot;device\&quot;: \&quot;MCP8021\&quot;,\n        \&quot;configuration\&quot;: {\n          \&quot;sleepMode\&quot;: \&quot;standby\&quot;,\n          \&quot;shortCircuitDetect\&quot;: false,\n          \&quot;underVoltageLockout\&quot;: false\n        },\n        \&quot;pins\&quot;: {\n          \&quot;RX\&quot;: \&quot;RC12\&quot;,\n          \&quot;TX\&quot;: \&quot;RC12\&quot;,\n          \&quot;fault\&quot;: \&quot;RB12\&quot;,\n          \&quot;outputEnable\&quot;: \&quot;RB13\&quot;\n        }\n      },\n      \&quot;voltage\&quot;: {\n        \&quot;phase\&quot;: {\n          \&quot;timeConstant\&quot;: 6.11E-6,\n          \&quot;fullscale\&quot;: 36.3\n        },\n        \&quot;dcLink\&quot;: {\n          \&quot;timeConstant\&quot;: 6.11E-6,\n          \&quot;fullscale\&quot;: 36.3,\n          \&quot;minimum\&quot;: 10.0,\n          \&quot;maximum\&quot;: 16.0,\n          \&quot;default\&quot;: 12.0\n        }\n      },\n      \&quot;current\&quot;: {\n        \&quot;phase\&quot;: {\n          \&quot;fullscale\&quot;: 22.0,\n          \&quot;maximum\&quot;: {\n            \&quot;continuous\&quot;: 10\n          },\n          \&quot;timeConstant\&quot;: 1.8814E-7\n        },\n        \&quot;dcLink\&quot;: {\n          \&quot;fullscale\&quot;: 22.0,\n          \&quot;timeConstant\&quot;: 1.8814E-7\n        }\n      },\n      \&quot;pwm\&quot;: {\n        \&quot;frequency\&quot;: {\n          \&quot;minimum\&quot;: 1000,\n          \&quot;maximum\&quot;: 100000,\n          \&quot;default\&quot;: 20000\n        },\n        \&quot;deadTime\&quot;: {\n          \&quot;minimum\&quot;: 6.7E-7,\n          \&quot;maximum\&quot;: 6.0E-6,\n          \&quot;default\&quot;: 1.0E-6\n        },\n        \&quot;dutyCycle\&quot;: {\n          \&quot;minimum\&quot;: 0.009,\n          \&quot;maximum\&quot;: 0.975\n        }\n      }\n    },\n    \&quot;peripherals\&quot;: {\n      \&quot;oscillator\&quot;: {\n        \&quot;clockSource\&quot;: \&quot;internal FRC\&quot;,\n        \&quot;inputClockFrequency\&quot;: 8000000\n      },\n      \&quot;adc\&quot;: {\n        \&quot;current\&quot;: {\n          \&quot;a\&quot;: {\n            \&quot;channel\&quot;: \&quot;AN1\&quot;,\n            \&quot;inverted\&quot;: true,\n            \&quot;signed\&quot;: true\n          },\n          \&quot;b\&quot;: {\n            \&quot;channel\&quot;: \&quot;AN4\&quot;,\n            \&quot;inverted\&quot;: true,\n            \&quot;signed\&quot;: true\n          },\n          \&quot;dcLink\&quot;: {\n            \&quot;channel\&quot;: \&quot;AN0\&quot;,\n            \&quot;inverted\&quot;: false,\n            \&quot;signed\&quot;: true\n          }\n        },\n        \&quot;voltage\&quot;: {\n          \&quot;dcLink\&quot;: {\n            \&quot;channel\&quot;: \&quot;AN12\&quot;,\n            \&quot;signed\&quot;: true\n          },\n          \&quot;a\&quot;: {\n            \&quot;channel\&quot;: \&quot;AN11\&quot;,\n            \&quot;signed\&quot;: false\n          },\n          \&quot;b\&quot;: {\n            \&quot;channel\&quot;: \&quot;AN10\&quot;,\n            \&quot;signed\&quot;: false\n          },\n          \&quot;c\&quot;: {\n            \&quot;channel\&quot;: \&quot;AN2\&quot;,\n            \&quot;signed\&quot;: false\n          }\n        },\n        \&quot;other\&quot;: {\n          \&quot;potentiometer\&quot;: {\n            \&quot;channel\&quot;: \&quot;AN15\&quot;,\n            \&quot;signed\&quot;: true\n          }\n        },\n        \&quot;samplingTime\&quot;: {\n          \&quot;default\&quot;: 3.0E-7,\n          \&quot;minimum\&quot;: 3.0E-7,\n          \&quot;maximum\&quot;: 3.0E-7\n        }\n      },\n      \&quot;pwm\&quot;: {\n        \&quot;polarity\&quot;: {\n          \&quot;upper\&quot;: \&quot;active-high\&quot;,\n          \&quot;lower\&quot;: \&quot;active-high\&quot;\n        },\n        \&quot;generators\&quot;: {\n          \&quot;a\&quot;: 1,\n          \&quot;b\&quot;: 3,\n          \&quot;c\&quot;: 4\n        },\n        \&quot;fault\&quot;: {\n          \&quot;polarity\&quot;: \&quot;active-high\&quot;,\n          \&quot;source\&quot;: \&quot;CMP1\&quot;\n        }\n      },\n      \&quot;opamp\&quot;: {\n        \&quot;enabled\&quot;: [\n          1,\n          2,\n          3\n        ]\n      },\n      \&quot;comparator\&quot;: {\n        \&quot;source\&quot;: \&quot;CMP1A\&quot;,\n        \&quot;inverted\&quot;: false,\n        \&quot;threshold\&quot;: 0.95\n      },\n      \&quot;gpio\&quot;: {\n        \&quot;MCAF_LED2\&quot;: {\n          \&quot;pin\&quot;: \&quot;RB1\&quot;,\n          \&quot;direction\&quot;: \&quot;output\&quot;,\n          \&quot;polarity\&quot;: \&quot;active-high\&quot;\n        },\n        \&quot;MCAF_BUTTON1\&quot;: {\n          \&quot;pin\&quot;: \&quot;RC9\&quot;,\n          \&quot;direction\&quot;: \&quot;input\&quot;,\n          \&quot;polarity\&quot;: \&quot;active-high\&quot;\n        },\n        \&quot;MCAF_BUTTON2\&quot;: {\n          \&quot;pin\&quot;: \&quot;RD12\&quot;,\n          \&quot;direction\&quot;: \&quot;input\&quot;,\n          \&quot;polarity\&quot;: \&quot;active-high\&quot;\n        }\n      },\n      \&quot;uart\&quot;: {\n        \&quot;pins\&quot;: {\n          \&quot;RX\&quot;: \&quot;RC7\&quot;,\n          \&quot;TX\&quot;: \&quot;RD10\&quot;\n        }\n      },\n      \&quot;debugger\&quot;: {\n        \&quot;channel\&quot;: 3\n      }\n    }\n  }\n}&quot;</value>
+      </entry>
+      <entry>
+         <key class="com.microchip.mcc.core.tokenManager.CustomKey" moduleName="FocAlgorithm" name="component"/>
+         <value>&lt;focAlgorithmState&gt;
+   &lt;handle&gt;New FOC Algorithm&lt;/handle&gt;
+   &lt;name&gt;FOC&lt;/name&gt;
+   &lt;type&gt;FOC&lt;/type&gt;
+   &lt;version&gt;2.15&lt;/version&gt;
+&lt;/focAlgorithmState&gt;</value>
+      </entry>
+      <entry>
+         <key class="com.microchip.mcc.core.tokenManager.CustomKey" moduleName="PllEstimator" name="component"/>
+         <value>&lt;pllEstimatorState&gt;
+   &lt;handle&gt;New PLL Estimator&lt;/handle&gt;
+   &lt;name&gt;PLL&lt;/name&gt;
+   &lt;type&gt;PLL&lt;/type&gt;
+   &lt;delayTime1&gt;0.000100 one&lt;/delayTime1&gt;
+   &lt;delayTime2&gt;0.0000500 one&lt;/delayTime2&gt;
+   &lt;timeConstant&gt;0.00219 s&lt;/timeConstant&gt;
+   &lt;normalizedCutoffFrequency&gt;732 Hz&lt;/normalizedCutoffFrequency&gt;
+   &lt;linearizationReferenceFrequency&gt;125.66371 Hz&lt;/linearizationReferenceFrequency&gt;
+   &lt;adcResolution&gt;10 one&lt;/adcResolution&gt;
+   &lt;version&gt;2.15&lt;/version&gt;
+&lt;/pllEstimatorState&gt;</value>
+      </entry>
+      <entry>
+         <key class="com.microchip.mcc.core.tokenManager.CustomKey" moduleName="PmsmFocSelfCommissioningComponent" name="component"/>
+         <value>&lt;selfCommissioningState&gt;
+   &lt;maxMotorSpeed&gt;2094.4 rad/s&lt;/maxMotorSpeed&gt;
+   &lt;spinDownTime&gt;1.0 s&lt;/spinDownTime&gt;
+   &lt;calibrationResistance&gt;12 Ω_line_to_neutral&lt;/calibrationResistance&gt;
+   &lt;currentPhaseLag&gt;10.0 one&lt;/currentPhaseLag&gt;
+   &lt;currentPhaseMargin&gt;95.0 one&lt;/currentPhaseMargin&gt;
+   &lt;motor-parameters&gt;
+      &lt;Rs&gt;
+         &lt;measured&gt;0 Ω_line_to_neutral&lt;/measured&gt;
+         &lt;active&gt;0.08090 Ω_line_to_neutral&lt;/active&gt;
+      &lt;/Rs&gt;
+      &lt;Ld&gt;
+         &lt;measured&gt;0 H_line_to_neutral&lt;/measured&gt;
+         &lt;active&gt;0.0000129400 H_line_to_neutral&lt;/active&gt;
+      &lt;/Ld&gt;
+      &lt;Lq&gt;
+         &lt;measured&gt;0 H_line_to_neutral&lt;/measured&gt;
+         &lt;active&gt;0.0000129400 H_line_to_neutral&lt;/active&gt;
+      &lt;/Lq&gt;
+      &lt;Ke&gt;
+         &lt;measured&gt;0 V/rad/s&lt;/measured&gt;
+         &lt;active&gt;0.0056294109049071411532 V/rad/s&lt;/active&gt;
+      &lt;/Ke&gt;
+      &lt;B&gt;
+         &lt;measured&gt;0 one&lt;/measured&gt;
+         &lt;active&gt;0.000012211 one&lt;/active&gt;
+      &lt;/B&gt;
+      &lt;Tf&gt;
+         &lt;measured&gt;0 one&lt;/measured&gt;
+         &lt;active&gt;0.0048125 one&lt;/active&gt;
+      &lt;/Tf&gt;
+      &lt;J&gt;
+         &lt;measured&gt;0 one&lt;/measured&gt;
+         &lt;active&gt;0.0000060 one&lt;/active&gt;
+      &lt;/J&gt;
+   &lt;/motor-parameters&gt;
+   &lt;board-calibration&gt;
+      &lt;vbus-scaling-factor&gt;
+         &lt;measured&gt;11.0 one&lt;/measured&gt;
+         &lt;entered&gt;11.0 one&lt;/entered&gt;
+         &lt;override&gt;false&lt;/override&gt;
+      &lt;/vbus-scaling-factor&gt;
+      &lt;offset-voltage-error-im1&gt;
+         &lt;measured&gt;0 one&lt;/measured&gt;
+         &lt;entered&gt;0 one&lt;/entered&gt;
+         &lt;override&gt;false&lt;/override&gt;
+      &lt;/offset-voltage-error-im1&gt;
+      &lt;offset-voltage-error-im2&gt;
+         &lt;measured&gt;0 one&lt;/measured&gt;
+         &lt;entered&gt;0 one&lt;/entered&gt;
+         &lt;override&gt;false&lt;/override&gt;
+      &lt;/offset-voltage-error-im2&gt;
+      &lt;offset-voltage-error-im3&gt;
+         &lt;measured&gt;0 one&lt;/measured&gt;
+         &lt;entered&gt;0 one&lt;/entered&gt;
+         &lt;override&gt;false&lt;/override&gt;
+      &lt;/offset-voltage-error-im3&gt;
+      &lt;offset-voltage-error-isum&gt;
+         &lt;measured&gt;0 one&lt;/measured&gt;
+         &lt;entered&gt;0 one&lt;/entered&gt;
+         &lt;override&gt;false&lt;/override&gt;
+      &lt;/offset-voltage-error-isum&gt;
+      &lt;current-sense-gain-im1&gt;
+         &lt;measured&gt;0.075 one&lt;/measured&gt;
+         &lt;entered&gt;0.075 one&lt;/entered&gt;
+         &lt;override&gt;false&lt;/override&gt;
+      &lt;/current-sense-gain-im1&gt;
+      &lt;current-sense-gain-im2&gt;
+         &lt;measured&gt;0.075 one&lt;/measured&gt;
+         &lt;entered&gt;0.075 one&lt;/entered&gt;
+         &lt;override&gt;false&lt;/override&gt;
+      &lt;/current-sense-gain-im2&gt;
+      &lt;current-sense-gain-im3&gt;
+         &lt;measured&gt;0.075 one&lt;/measured&gt;
+         &lt;entered&gt;0.075 one&lt;/entered&gt;
+         &lt;override&gt;false&lt;/override&gt;
+      &lt;/current-sense-gain-im3&gt;
+      &lt;current-sense-gain-isum&gt;
+         &lt;measured&gt;0.075 one&lt;/measured&gt;
+         &lt;entered&gt;0.075 one&lt;/entered&gt;
+         &lt;override&gt;false&lt;/override&gt;
+      &lt;/current-sense-gain-isum&gt;
+   &lt;/board-calibration&gt;
+   &lt;version&gt;2.15&lt;/version&gt;
+&lt;/selfCommissioningState&gt;</value>
+      </entry>
+      <entry>
+         <key class="com.microchip.mcc.core.tokenManager.CustomKey" moduleName="PmsmMotor" name="component"/>
+         <value>&lt;pmsmMotorState&gt;
+   &lt;handle&gt;New Hurst300&lt;/handle&gt;
+   &lt;nickname&gt;Racestar&lt;/nickname&gt;
+   &lt;mfrCompanyName&gt;Racestar&lt;/mfrCompanyName&gt;
+   &lt;mfrMotorName&gt;Racestar_980KV_7PP&lt;/mfrMotorName&gt;
+   &lt;mfrPartNumber&gt;BR2212&lt;/mfrPartNumber&gt;
+   &lt;mfrAdditionalInfo&gt;&lt;/mfrAdditionalInfo&gt;
+   &lt;mchpDirectPartNumber&gt;&lt;/mchpDirectPartNumber&gt;
+   &lt;nameplate&gt;
+      &lt;namePlateRatedCurrentContinuous&gt;11.0 A&lt;/namePlateRatedCurrentContinuous&gt;
+      &lt;namePlateRatedPeakCurrent&gt;11.0 A&lt;/namePlateRatedPeakCurrent&gt;
+      &lt;namePlateRatedVoltage&gt;11.1 V&lt;/namePlateRatedVoltage&gt;
+      &lt;namePlateBaseSpeed&gt;1139.141496191658978060 rad/s&lt;/namePlateBaseSpeed&gt;
+      &lt;namePlateRatedSpeed&gt;1139.141496191658978060 rad/s&lt;/namePlateRatedSpeed&gt;
+   &lt;/nameplate&gt;
+   &lt;other&gt;
+      &lt;fullscaleBaseRatio&gt;1.5 one&lt;/fullscaleBaseRatio&gt;
+      &lt;polePairs&gt;7.0 one&lt;/polePairs&gt;
+   &lt;/other&gt;
+   &lt;version&gt;2.15&lt;/version&gt;
+&lt;/pmsmMotorState&gt;</value>
+      </entry>
+      <entry>
+         <key class="com.microchip.mcc.core.tokenManager.CustomKey" moduleName="SimpleAxis" name="boardSelection"/>
+         <value>dsPIC33CDVC256MP506 Drone Ref Design</value>
+      </entry>
+      <entry>
+         <key class="com.microchip.mcc.core.tokenManager.CustomKey" moduleName="SimpleAxis" name="component"/>
+         <value>&lt;simpleAxisState&gt;
+   &lt;handle&gt;New Axis&lt;/handle&gt;
+   &lt;dependencies&gt;
+      &lt;Motor&gt;PmsmMotor&lt;/Motor&gt;
+      &lt;Algorithm&gt;FocAlgorithm&lt;/Algorithm&gt;
+      &lt;ForwardPath&gt;DynamicBoard&lt;/ForwardPath&gt;
+      &lt;FeedbackPath&gt;PllEstimator&lt;/FeedbackPath&gt;
+      &lt;MechanicalSystem&gt;ConstantLoad&lt;/MechanicalSystem&gt;
+   &lt;/dependencies&gt;
+   &lt;version&gt;2.15&lt;/version&gt;
+&lt;/simpleAxisState&gt;</value>
+      </entry>
+      <entry>
+         <key class="com.microchip.mcc.core.tokenManager.CustomKey" moduleName="SimpleAxis" name="customBoardData"/>
+         <value>&quot;{\n  \&quot;identification\&quot;: {\n    \&quot;id\&quot;: \&quot;cdvc-drone02\&quot;,\n    \&quot;displayName\&quot;: \&quot;dsPIC33CDVC256MP506 Drone Ref Design\&quot;,\n    \&quot;description\&quot;: \&quot;Pallas Reference Design\&quot;\n  },\n  \&quot;characteristics\&quot;: {\n    \&quot;device\&quot;: \&quot;dsPIC33CDVC256MP506\&quot;,\n    \&quot;gateDriver\&quot;: {\n      \&quot;device\&quot;: \&quot;MCP8021\&quot;,\n      \&quot;configuration\&quot;: {\n        \&quot;sleepMode\&quot;: \&quot;standby\&quot;,\n        \&quot;shortCircuitDetect\&quot;: false,\n        \&quot;underVoltageLockout\&quot;: false\n      },\n      \&quot;pins\&quot;: {\n        \&quot;RX\&quot;: \&quot;RC12\&quot;,\n        \&quot;TX\&quot;: \&quot;RC12\&quot;,\n        \&quot;fault\&quot;: \&quot;RB12\&quot;,\n        \&quot;outputEnable\&quot;: \&quot;RB13\&quot;\n      }\n    },\n    \&quot;voltage\&quot;: {\n      \&quot;phase\&quot;: {\n        \&quot;timeConstant\&quot;: 6.11E-6,\n        \&quot;fullscale\&quot;: 36.3\n      },\n      \&quot;dcLink\&quot;: {\n        \&quot;timeConstant\&quot;: 6.11E-6,\n        \&quot;fullscale\&quot;: 36.3,\n        \&quot;minimum\&quot;: 10.0,\n        \&quot;maximum\&quot;: 16.0,\n        \&quot;default\&quot;: 12.0\n      }\n    },\n    \&quot;current\&quot;: {\n      \&quot;phase\&quot;: {\n        \&quot;fullscale\&quot;: 22.0,\n        \&quot;maximum\&quot;: {\n          \&quot;continuous\&quot;: 10\n        },\n        \&quot;timeConstant\&quot;: 1.8814E-7\n      },\n      \&quot;dcLink\&quot;: {\n        \&quot;fullscale\&quot;: 22.0,\n        \&quot;timeConstant\&quot;: 1.8814E-7\n      }\n    },\n    \&quot;pwm\&quot;: {\n      \&quot;frequency\&quot;: {\n        \&quot;minimum\&quot;: 1000,\n        \&quot;maximum\&quot;: 100000,\n        \&quot;default\&quot;: 20000\n      },\n      \&quot;deadTime\&quot;: {\n        \&quot;minimum\&quot;: 6.7E-7,\n        \&quot;maximum\&quot;: 6.0E-6,\n        \&quot;default\&quot;: 1.0E-6\n      },\n      \&quot;dutyCycle\&quot;: {\n        \&quot;minimum\&quot;: 0.009,\n        \&quot;maximum\&quot;: 0.975\n      }\n    }\n  },\n  \&quot;peripherals\&quot;: {\n    \&quot;oscillator\&quot;: {\n      \&quot;clockSource\&quot;: \&quot;internal FRC\&quot;,\n      \&quot;inputClockFrequency\&quot;: 8000000\n    },\n    \&quot;adc\&quot;: {\n      \&quot;current\&quot;: {\n        \&quot;a\&quot;: {\n          \&quot;channel\&quot;: \&quot;AN1\&quot;,\n          \&quot;inverted\&quot;: true,\n          \&quot;signed\&quot;: true\n        },\n        \&quot;b\&quot;: {\n          \&quot;channel\&quot;: \&quot;AN4\&quot;,\n          \&quot;inverted\&quot;: true,\n          \&quot;signed\&quot;: true\n        },\n        \&quot;dcLink\&quot;: {\n          \&quot;channel\&quot;: \&quot;AN0\&quot;,\n          \&quot;inverted\&quot;: false,\n          \&quot;signed\&quot;: true\n        }\n      },\n      \&quot;voltage\&quot;: {\n        \&quot;dcLink\&quot;: {\n          \&quot;channel\&quot;: \&quot;AN12\&quot;,\n          \&quot;signed\&quot;: true\n        },\n        \&quot;a\&quot;: {\n          \&quot;channel\&quot;: \&quot;AN11\&quot;,\n          \&quot;signed\&quot;: false\n        },\n        \&quot;b\&quot;: {\n          \&quot;channel\&quot;: \&quot;AN10\&quot;,\n          \&quot;signed\&quot;: false\n        },\n        \&quot;c\&quot;: {\n          \&quot;channel\&quot;: \&quot;AN2\&quot;,\n          \&quot;signed\&quot;: false\n        }\n      },\n      \&quot;other\&quot;: {\n        \&quot;potentiometer\&quot;: {\n          \&quot;channel\&quot;: \&quot;AN15\&quot;,\n          \&quot;signed\&quot;: true\n        }\n      },\n      \&quot;samplingTime\&quot;: {\n        \&quot;default\&quot;: 3.0E-7,\n        \&quot;minimum\&quot;: 3.0E-7,\n        \&quot;maximum\&quot;: 3.0E-7\n      }\n    },\n    \&quot;pwm\&quot;: {\n      \&quot;polarity\&quot;: {\n        \&quot;upper\&quot;: \&quot;active-high\&quot;,\n        \&quot;lower\&quot;: \&quot;active-high\&quot;\n      },\n      \&quot;generators\&quot;: {\n        \&quot;a\&quot;: 1,\n        \&quot;b\&quot;: 3,\n        \&quot;c\&quot;: 4\n      },\n      \&quot;fault\&quot;: {\n        \&quot;polarity\&quot;: \&quot;active-high\&quot;,\n        \&quot;source\&quot;: \&quot;CMP1\&quot;\n      }\n    },\n    \&quot;opamp\&quot;: {\n      \&quot;enabled\&quot;: [\n        1,\n        2,\n        3\n      ]\n    },\n    \&quot;comparator\&quot;: {\n      \&quot;source\&quot;: \&quot;CMP1A\&quot;,\n      \&quot;inverted\&quot;: false,\n      \&quot;threshold\&quot;: 0.95\n    },\n    \&quot;gpio\&quot;: {\n      \&quot;MCAF_LED2\&quot;: {\n        \&quot;pin\&quot;: \&quot;RB1\&quot;,\n        \&quot;direction\&quot;: \&quot;output\&quot;,\n        \&quot;polarity\&quot;: \&quot;active-high\&quot;\n      },\n      \&quot;MCAF_BUTTON1\&quot;: {\n        \&quot;pin\&quot;: \&quot;RC9\&quot;,\n        \&quot;direction\&quot;: \&quot;input\&quot;,\n        \&quot;polarity\&quot;: \&quot;active-high\&quot;\n      },\n      \&quot;MCAF_BUTTON2\&quot;: {\n        \&quot;pin\&quot;: \&quot;RD12\&quot;,\n        \&quot;direction\&quot;: \&quot;input\&quot;,\n        \&quot;polarity\&quot;: \&quot;active-high\&quot;\n      }\n    },\n    \&quot;uart\&quot;: {\n      \&quot;pins\&quot;: {\n        \&quot;RX\&quot;: \&quot;RC7\&quot;,\n        \&quot;TX\&quot;: \&quot;RD10\&quot;\n      }\n    },\n    \&quot;debugger\&quot;: {\n      \&quot;channel\&quot;: 3\n    }\n  }\n}&quot;</value>
+      </entry>
+      <entry>
+         <key class="com.microchip.mcc.core.tokenManager.CustomKey" moduleName="SimpleAxis" name="diffViewerSettings"/>
+         <value/>
+      </entry>
+      <entry>
+         <key class="com.microchip.mcc.core.tokenManager.CustomKey" moduleName="SimpleAxis" name="pimSelection"/>
+         <value>PIM Info Not Available</value>
+      </entry>
+   </tokenMap>
+   <generatedFileHashHistoryMap class="java.util.TreeMap">
+      <entry>
+         <file>main.c</file>
+         <hash>079b80a4a1aa92aa4ffb6011cbe7f83a516605de14df5f07b41b1e4702b628bd</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\adc\adc1.h</file>
+         <hash>570157eb71690ebc311e6cecb23368d625d585bd576bd7015a5217e8fd05bcf7</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\adc\adc_features.h</file>
+         <hash>f075b7ed1eec8874906551d9fe1c7b98d3f9e01aede3f519f1b9a4920f686e47</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\adc\adc_interface.h</file>
+         <hash>27f09f7b13cb53adddc5b2bd14230104b6d13a92df260b0c9a8f7fc05356609c</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\adc\adc_types.h</file>
+         <hash>89f8f1fb28c9632c9e60648eb2e400ecf3c707f429735d5b68649df5dbfb13e8</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\adc\src\adc1.c</file>
+         <hash>d04ded7c42f65d928c7afb5342f692f639980c3a5d3360c3dd791917361c1af0</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\can\can1.h</file>
+         <hash>cb6a826b6c9176ac8936cb016e8e0b3c29c8467b449b9c48b6eb36f69e758de6</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\can\can_features.h</file>
+         <hash>2f38de7cdf1c2731c69db2b04587b5785da891df29ed309b7187ae7a9d78270d</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\can\can_interface.h</file>
+         <hash>94748563c766d23bd7404204dda7fac1aeb34ea190bb712940086bc36083dc6f</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\can\can_types.h</file>
+         <hash>a92a9bbbf01c9fcbb141fb54aefaae4d742449c0205ab6073973655b4350cc03</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\can\src\can1.c</file>
+         <hash>ddd693346f64ab580f4f1bdbd54d171147f249650a6cdb533da506a983bf8ff5</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\cmp\cmp1.h</file>
+         <hash>130293a7df0cf57582219a3027ff779048fed58bcae5fbceda36e6d757ea58db</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\cmp\cmp_interface.h</file>
+         <hash>2db06c019e46822925457504c2012ccd01d6ff178950c29ff1dc627993644fd2</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\cmp\src\cmp1.c</file>
+         <hash>476d130267245adad3254a689671b7b5e2b2038c3b2c198e3e1ddf63caae1d35</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\input_capture\input_capture_interface.h</file>
+         <hash>4b3682386c2c20c74555a0f18c65c452eb4bd6f0295ee8fe14a1f22891d3e1aa</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\input_capture\sccp2.h</file>
+         <hash>6461a0fd2cc23310fff844a7f9e1d82c4d0556e9128e08aa17ecb0b4ccb8e65a</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\input_capture\src\sccp2.c</file>
+         <hash>73177d070a28fa61b641ee22fb72f613a6096cb2be95ffebd59223c36570e200</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\mcp802x\MCP802X_task.h</file>
+         <hash>1f7ab806451b3f67e7144e77bf20e378477986c8c4b9b90012256fdbd4a59387</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\mcp802x\mcp8021.h</file>
+         <hash>280f35cd509d456bdf4db37229c22e8265ff10ce7ac17d94e9c04e9614c5a565</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\mcp802x\src\MCP802X_task.c</file>
+         <hash>f198fc9ea97845e0463c2959f5d88648bd605bfe3d77ffd82af1c0bf788b8532</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\mcp802x\src\mcp8021.c</file>
+         <hash>de2765db5a4808e01c39f786e44c5755edd838bc42a90af9108728eb513fd039</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\LICENSE.txt</file>
+         <hash>ffae2d3482e9e29acc105f3cd8bea4f4d9c42c586d042052f8a00556edf6020a</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\adc_compensation.c</file>
+         <hash>2783b52231b773a07c24cd1a163bc8f022ff98c2246273313dc58a5fd48dd515</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\adc_compensation.h</file>
+         <hash>f4aacfb7bae3699f6621e44c54c3a6fce016eab4234445c596d0115f0edf11e0</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\adc_compensation_types.h</file>
+         <hash>638bdb2e151e8746121407e199f9cd9faa177905b66c390a7001a9b6c97d46ac</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\aux-files\parameters.html</file>
+         <hash>6627522295527d146c94b6edf5d28110e71db4f17667fa740cb74cac321f5fae</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\aux-files\parameters.json</file>
+         <hash>a31f2f330641adbceb98aae26ed1b2c6dbfe7ef8bbf0cbf040e51652d261b950</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\aux-files\report.html</file>
+         <hash>7868c49a3567776407157b9da2ffcf3b79a7874a7bfc12691febf7168dcb7996</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\aux-files\report.json</file>
+         <hash>267bb5c50709b66fde01bea07b1ee6366af8a00f42d207f796973be0e9cbdef0</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\aux-files\report.xml.txt</file>
+         <hash>e36e0cdeaef35964bb40b44fac4fd6625f810d712a8b86f8ad02bc4b727a8392</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\board_service.c</file>
+         <hash>2977bd7b0b302aeff6e02b4ebb76d65b30cd66e66bb00c1f0031b81d76ba0a0f</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\board_service.h</file>
+         <hash>14f257ac2387caa22bf3a18e9623292b598fa3e67c76993fa72333b036d895c8</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\board_service_types.h</file>
+         <hash>e41ad8bb3a598899d663d14f5bc474c35356e0c02af617cae4c618a9176357c5</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\commutation.c</file>
+         <hash>68f1f0f013e3897ff1c468231cacaa04d0b2b462bf7f47cbda0a159e26d49700</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\commutation.h</file>
+         <hash>91af5b70b9ce5a3cdb389a97b914a651bf6ec706c984fc8d2960654a5f62d546</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\commutation\atpll.c</file>
+         <hash>b4dcf3a16d26566e088dcb9f6cd9f5e6d42fe0547882aaf048f1ea04461bbc00</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\commutation\atpll.h</file>
+         <hash>3d13b9afb09a1f3075fefbb74e41460a1e1237bff78f5971be7a852860de9b5b</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\commutation\common.h</file>
+         <hash>2e08cb7f23a31470732a7aa0dbf5a055cd3616ad4bbb0020f38639be5870f1b4</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\commutation_excitation.h</file>
+         <hash>8e2910c450322dc7e081403988e11d8990784b86309d8b39efca9ffdebe8dcb3</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\commutation_types.h</file>
+         <hash>22dc454b480f8f7f9c3aca75f4a99393d85d41696542407eadf67f499692d2ba</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\current_measure.c</file>
+         <hash>8c2ec7fa8c9e6c3823c7b211511f3052ce8ada76ffde50c8da91e8f71e4c0974</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\current_measure.h</file>
+         <hash>48e83b8a2c4b4eb04ec3065415ab02bfcd194f20fe339e57e7dcce4f590573b9</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\current_measure_types.h</file>
+         <hash>9c2cfd2544e3441e7c512310167344efcd7cc0d15a98458490b9f4c919311a3d</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\deadtimecomp.h</file>
+         <hash>4af59c3a3cd3057d46ee17e38702170c0e6df9b6aaa0fa5037e7f565536c609d</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\deadtimecomp_types.h</file>
+         <hash>152816029e3cdcce79fd75101f2f5f3ccf72de0fac26eb79664b8db37b68d14c</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\diagnostics.c</file>
+         <hash>4c346de88aa137fdc6d4a8295e878857657106aea4e1c5a869dfa881054ba85a</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\diagnostics.h</file>
+         <hash>caade0de57578d43098b83c0ab14154bfc82603dabe59a8416ce5143c78cb4e3</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\dyn_current.h</file>
+         <hash>dad2e830aa7b17b8f4082f9a8003ff8547fd610cb3fca9144017ed34ee5f266c</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\dyn_current_types.h</file>
+         <hash>f94fb7a175781e8a8aa326812372487e45b0871fd2f68594e2af3384920a7211</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\error_codes.h</file>
+         <hash>89e65e81933781b482154834268ab64f9a77379cf4544b06d29a90e6cd6685fd</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\fault_detect.c</file>
+         <hash>82273a3f685a8b1890e8b9e113c437b865e7048c23d3d2be5a6c8f1bd9839c14</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\fault_detect.h</file>
+         <hash>e46cdb865a0a568bf870b0858bfb3d6d70bbd0ebc1988ac834d0d2276108521f</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\fault_detect_types.h</file>
+         <hash>94edddd6b229f5cf017e91d0bec9c43141a435a36157860c079ca6bd6e0af450</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\fault_handle.c</file>
+         <hash>e2aac83307e14e03669ed8f6a18e10d8f9ddd7a4440640294595d6990586dcb2</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\fault_handle.h</file>
+         <hash>03d34dbbe7b008fe06a74c310c9f3398e4e922cbaa6f1a22c48542554ec35719</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\fault_handle_types.h</file>
+         <hash>c949e6ce771ef3c231425a45a256557779b9258d05d5b4904d72fa277c3ff1d7</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\filter.h</file>
+         <hash>40a767c30df625c3522fb7f057f25058afc1168b23b0fb3c5e13847f8b8ae7ab</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\filter_types.h</file>
+         <hash>295e009783213a965352eb67ff03a30cd2936a1cb755d3d868a2a63cb480f609</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\flux_control.h</file>
+         <hash>ad03577403873eb5561d9a1f41bda9b2d67b4d505723fb110452b6cdaf33305d</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\flux_control_types.h</file>
+         <hash>69696b2091a0a0f191f3443fe399fd135f9a7b7e2a2992545dbbabf784afc158</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\foc.c</file>
+         <hash>196ce07fe07e05c97d6e58b171a13866c9f2da1cfc7fa5c503483c0320861896</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\foc.h</file>
+         <hash>69ccd16509b560b06ad607bfc384cabe79a8a0e6eb23d4122f4d635f8a2e1bef</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\foc_types.h</file>
+         <hash>4872a07838740177f6dba4f86f77be1c7f117fdfbc8270faa5bd2666680b66ae</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\gate_drive.c</file>
+         <hash>9aeb09712032ca6ef80741d90b7d7aa09b4294b2404d9716de3f6d2663ca6423</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\gate_drive.h</file>
+         <hash>88236ac1ded5ba338a7fde64ce8b1ae2c221dd58f17852f97211839d1c91938a</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\gate_drive_types.h</file>
+         <hash>7960306bb2ed145e687314d53f9b5f2fc1a04d5201778418af02be551088e4c3</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\hal.h</file>
+         <hash>0b914a2e704bbb23de4a7d74056743ae86822f850488927b5f5d213daeaf6695</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\hal\gate_driver_interface.h</file>
+         <hash>6f9a32857c27027a821bfb64ef27cbbfd41b1b1bcc4fae63982321cc582e12e4</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\hal\hardware_access_functions.c</file>
+         <hash>5ebe048f3f433a5bae878cde14cdc5007c30d25cfb3a8627169a1a61293e183b</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\hal\hardware_access_functions.h</file>
+         <hash>f5a32668c858d6d539511ae750a685ac6cd4ae4a5f8e604a79215f665af82019</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\hal\hardware_access_functions_params.h</file>
+         <hash>1ade2e9bc2a31a662e4d7ad714d8e2ad2a9404525976aaca38b6e3b13b4cb001</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\hal\hardware_access_functions_types.h</file>
+         <hash>5af5528d93d710d8df0ebe2b84cf306797fc28e8e9d044cf770b48c855667663</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\hal\mcaf_pin_manager.c</file>
+         <hash>8279f6aaed75ed7c0a96119690367c83d59bcc2e21d4ac60839fc983bc78301b</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\hal\mcaf_pin_manager.h</file>
+         <hash>457de714bc38569284bbeec051525256c0a892365b57bff255b9f9921fc04084</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\isr.c</file>
+         <hash>cda3eb0bd3336321fb0376ec9b4b9bcd7751523048a4e873b2260e7812ce235c</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\library\mc-library\README.md</file>
+         <hash>2481bf2a3ce6433c895eb301e90b863ec9add9b38e8e4f0f59e1359ec6d5ff60</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\library\mc-library\libmotor_control_dspic-elf.a</file>
+         <hash>137498e33422507407732382067d60c68ea13eb8d4ef27e8941a737faf8fa422</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\library\mc-library\motor_control.h</file>
+         <hash>3fde6b47fc1242f64dcaebb279eaeeecd535d6392c7b441f3c9ba76110323753</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\library\mc-library\motor_control_declarations.h</file>
+         <hash>2d4a5e9d19074f304444e29b523751f93424dc3c51621081bc893cc07ca3a105</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\library\mc-library\motor_control_dsp.h</file>
+         <hash>d4a6b8416bbc3a628ec6f331bc38b02d8214419d76ded98aa2e472665198f65d</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\library\mc-library\motor_control_inline_declarations.h</file>
+         <hash>eb73e23c37c08a876e95b6f645c9d58170c2bd357ca1397862799b1a739943a8</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\library\mc-library\motor_control_inline_dspic.h</file>
+         <hash>8fe93b28b4cacd97c575c0ce51313499e955b3da7b8f7d12866f8dac63deba21</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\library\mc-library\motor_control_inline_dspic_33A.h</file>
+         <hash>08b3c7fa1e85451e565290b24e87cdae921ea11ac94f98caa55b0b29274b9f18</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\library\mc-library\motor_control_inline_internal.h</file>
+         <hash>9c67f50a264488db9a35e44e325defc6186d3b858dddd977fab015747800aad3</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\library\mc-library\motor_control_inline_internal_33A.h</file>
+         <hash>9e2fcc371f49c7e88fc2cb145502ddb27698223d9e2e326fc5995936c7f972f6</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\library\mc-library\motor_control_mapping.h</file>
+         <hash>3c58ef4df23a48e221e6e1fc1234bd070358c838181c5bc9d3cff374f999a9de</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\library\mc-library\motor_control_types.h</file>
+         <hash>e2ad2b604b48609ab00b09fac8d323ebe763a0d716680c43fa0ef468fa0d785d</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\library\mc-library\motor_control_util.h</file>
+         <hash>e2010f6b4eabd3754bf940517064da650248272a430c9cf80ee49a477878f318</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\library\mc-library\motor_control_util_33A.h</file>
+         <hash>3827cb26706a8d77ddf7b6a14d8bf34cc44ebb5fc1893f7fd6e8b8088d5584fa</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\library\x2cscope\X2Cscope.h</file>
+         <hash>58ab581795ce0345c60583ec7ef6963616836f7e2c428dcf9a0ee8a589c18a1f</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\library\x2cscope\libx2cscope-dspic-elf.a</file>
+         <hash>1e017bb54aecaa77abdea19038d381b02c8b0d61db8684a03d62cab411a35e36</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\math\sqrt.c</file>
+         <hash>7d387f6c8a9df84d92d663b682db840cb67ebed45392f000cc749655405925c1</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\math\sqrt.h</file>
+         <hash>118bdb4da2413f278e3a6d651ae5ab6c229178c87738380b4fe58126588a2641</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\math_asm.h</file>
+         <hash>c5736d078cca253070297aba62692a47539b76495bd875deefd7f5e6d02da112</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\math_asm.s</file>
+         <hash>438675b176d34d25ab4cb58253b850de297010f43699d91dcc8ee3d654e75105</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\mcaf_main.c</file>
+         <hash>c257fb056f885cd393903e9d72563252db7b74038455f35aaba2b8b7fbe942b1</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\mcaf_main.h</file>
+         <hash>88a6bc696760aa68323a11553073b786976e4609355b6a056e8ebfe888332d2d</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\mcaf_sample_application.c</file>
+         <hash>e6f8c615f9b12c3d15e74756356724fa0f9d0f66eeb1db6701a49c6181f803ba</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\mcaf_sample_application.h</file>
+         <hash>409ab5402b581764b5e221dd527e76dd33d13c5900940a78e634244e3c8f3f94</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\mcaf_traps.c</file>
+         <hash>63e26aa6091bbc72b8574d72a86d559df35dd44a28b7e2fcdfd879d7426b9d07</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\mcaf_traps.h</file>
+         <hash>b7f3968ceef087c425c16c22594f8d7ba724d8df96d0921c459c547e5853a8da</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\mcaf_watchdog.h</file>
+         <hash>2e7a51de2c2adbfb58d9aef9e171df2fb87bbbf04ff3e6035b6ef409e263874f</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\mcapi.c</file>
+         <hash>2a241583f8a00d51955164243473c6a4b44d1f3c39cfa0cb360b7517755a7d15</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\mcapi.h</file>
+         <hash>61d936a25ac2e4fed5369d2ee622b59def957cc0169bf3d91fd62fe0306da14a</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\mcapi_internal.h</file>
+         <hash>47f1d7931b4d4d2067b4c6db4feaf7577192c0d77d9461557a676a492f4f796a</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\mcapi_types.h</file>
+         <hash>749679e548c30690a4a1346449debbd62d14d88ebbd65277c16f68bf97f084a2</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\metadata\data_model_snapshot.c</file>
+         <hash>de9afa1f9d17e65e25b807c5b3cc66419abbb2a351a74899f6e319ea558558fe</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\monitor.c</file>
+         <hash>e5c2af1ffa8e6c4223f693976f46362ec98cdc9f7885dd5c5d5f890d3fea5fb5</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\monitor.h</file>
+         <hash>b4bde4fa23804ea6627016d82692c2fea8c13a6d22d8f5fcdb1a4ac5517b90da</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\monitor_types.h</file>
+         <hash>61600ba9a3c322961eb7401caba41ecae4dcedd5fcb7923e60ff51fa59b04137</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\motor_control_function_mapping.h</file>
+         <hash>d8c83a164509669f90884d1a99a0ace2cd66228386a0ae736b5071ef028581cb</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\motor_control_noinline.h</file>
+         <hash>b777cdd2dce8a651caa1fc432d113dfd048547656216f4746b62ca7fd5bfa25f</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\parameters\adc_params.h</file>
+         <hash>c2caec506475f01a82d1a9a77c05a7388dc81e463950fc9bd7e08a8d2788366c</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\parameters\atpll_params.h</file>
+         <hash>5a45099d1a6af321ca33914abc55df0bc6731b7371a4d09124160380e8628cd3</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\parameters\fault_detect_params.h</file>
+         <hash>777f05966a285e2f21ae343892cc42b22493639c2b2583d9b7715f111bc677f6</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\parameters\foc_params.h</file>
+         <hash>bbf718494c5bd0160747a1dc14cb811540b8e6bde24adf27bcc8b584b551a24c</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\parameters\hal_params.h</file>
+         <hash>4b612be21780d3efe1864e9ee205f2e90b5d42440fbea814932d059a324af3dc</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\parameters\init_params.c</file>
+         <hash>dbf54e3747e2e56dd6b7030c9263827ebe4a7b22935e7af364affa7a6b56a9d6</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\parameters\init_params.h</file>
+         <hash>f7f5c748c20a9f6b329eab77fffe31b1539af007de42dc0227259075cd0eed22</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\parameters\mcapi_params.h</file>
+         <hash>0b3ec8207409533a1f77cdd2814c3e08506eedf8d62bcd5a840c0dab2a2a2d71</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\parameters\motor_params.h</file>
+         <hash>f2841c28143165524110517cc4ab175c4dc333bb19fe5a46e3d862d2b0bed668</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\parameters\operating_params.h</file>
+         <hash>15d5be8eb8ec4d309dc343571523fb60247624dcdd95f428d2ae2b994db306a8</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\parameters\options.h</file>
+         <hash>e4768c74efaeb0ee6c2f4c967c5d211cef69328a6e289036d70e6de037f5ae5a</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\parameters\outerloop_params.h</file>
+         <hash>f51476394dc467d7ba30341d3311c223ca36e2e052d8996a0124d46ddcbac215</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\parameters\recover_params.h</file>
+         <hash>948c2ddbae84be5a27201599baf12d46da674a056da30c752ede69d1e741b195</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\parameters\sat_PI_params.h</file>
+         <hash>b83e5d664d3be45c02a536a9b2cb076e6e7028bebc2921e66d7cf6ed26684015</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\parameters\startup_params.h</file>
+         <hash>e274e50656356a5bcb8e21580cbaf9de1788cc4914bf08ea3d7bc074229d191b</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\parameters\timing_params.h</file>
+         <hash>733101f1e0ee9243611f7c9bce05e225a05f77abfec818fcf60ce261e21d0bce</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\recover.c</file>
+         <hash>50dba28a2260cc491abab45def6baf78d2fb101b5fe8005455b3ff66a5ce57f6</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\recover.h</file>
+         <hash>303fffd68899a646cf8acefdc8f3b8b586d91441ab1392a0d1480541b6d59a86</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\sat_PI.c</file>
+         <hash>28f224cf32244719195cf746c06c4f733273da44fc4e2d9fcd894f42374264cb</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\sat_PI.h</file>
+         <hash>a485dd6464a222ab2d599cbcebaea26fd0d9f396d07d2d98de04176f11bcdb72</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\sat_PI_types.h</file>
+         <hash>0b087c6971c4c6c98d9a1247ee0e263e4d7aeebc1c00b936977362bec6fed9ea</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\stall_detect.c</file>
+         <hash>e45453c9b0669fd2a22506df9701f79d44aa6b5a0d4fc5d2d7f41ee80186c134</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\stall_detect.h</file>
+         <hash>82ff2015f6f9179570dd509e731f4365d661639c0246ea9e8bb33529ccb967b8</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\stall_detect_types.h</file>
+         <hash>b372ff385b9bc6cbb9422532afb30a94d732f67230b556200774914e25dd6f78</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\startup.c</file>
+         <hash>67015bb7e35050121709df5b317bfa92a982404d4010b98bdd48e8cd0fc21a03</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\startup.h</file>
+         <hash>b4b8b58cb510352933836e37df85a80486899cd22253e69dbe1f8ecc963772f9</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\startup_types.h</file>
+         <hash>abc93909ba28d8f4f0208de164cd60f507c628b1b09e9e97417de71b4acb62fb</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\state_machine.c</file>
+         <hash>c25784f0a3c9157955f8a407bb4da7c632976fe0530f8052af0d71b674ee659f</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\state_machine.h</file>
+         <hash>178f299d6ace2e7dec75fb910e02d5570aff1759aefe83eb00749e3b678d3d5f</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\state_machine_types.h</file>
+         <hash>9096c343e8e179a4f118eeff0a38aad6a2d0e0d382793f8ab6b0adc8ad5be52f</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\system_init.c</file>
+         <hash>30fa2aa12fea522f1454e6177d251949380a51dfea3735ab7963a06f043efeda</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\system_init.h</file>
+         <hash>4e7bc9db519dbf0c2bdb4327d76e5ae43445992e8ebbfcc35e0e894ba1ea8464</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\system_state.c</file>
+         <hash>3626299e13172c852fee258c46d16c8b08a5d89825e3c86a2919c4dc0caa34d0</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\system_state.h</file>
+         <hash>e4a266d6730839672ff06c09152786aa666dd62b767e4e89dea5ccd032a3c331</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\test_harness.c</file>
+         <hash>fbc5d20dab8d97b43bef3a2ece6deae5055ddf5622463ff3e1768a0883d91999</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\test_harness.h</file>
+         <hash>f4d649a2d9a6693d95e938b7115e37bc5fea456f45b52eb13dd70b8d0fff2784</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\test_harness_timestamps.c</file>
+         <hash>227dda76fe3a3748501471a152f243ca4e44b04c90e97da127bab4324d0060a6</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\test_harness_timestamps.h</file>
+         <hash>d2844b2e7c2c17643f56a539d4c92083a0fa9adb97aaa293deb61ad2e344f7ba</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\timing.h</file>
+         <hash>50a9b45a580b696476e04f6fb9cbda5a461ffd5c463b682f9e218085e979b8f3</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\ui.c</file>
+         <hash>6686cf1c64bff2b11da06b1526ea41b0724b3a5cecb788d3b5e09e02a6c71ba0</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\ui.h</file>
+         <hash>b57c3de03550f5457eea446ce327e9b6d2589ea772a025a99a05bbe5be02fd6e</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\ui_types.h</file>
+         <hash>718af3fabd059924e08df31122cd6315805a2b78d60fe61ce1634a49b019cef8</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\units.h</file>
+         <hash>ec3969b7bae4700181b89969be753e3d8a0eb112b67bb547828ab5d54ba03291</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\util.h</file>
+         <hash>4f06fda1bd98164ab5633c392cb2d90f2dad83d0fb1b43e9e8050582ad7536a0</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\util_dspic_16bit.h</file>
+         <hash>ab918af743c45f722556d219ea7c4b61a7b42bff4794c9acfdcb7f408dbb5bc5</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\motorBench\util_types.h</file>
+         <hash>c2bd40d715db60f19744e8753316f64a8c62997d2ff06e8f68fcea5f813db386</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\opa\opa1.h</file>
+         <hash>d512c199a9bed6373504afd8c3d615970229b2da92f1afc3148c1c5e4bd7bad7</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\opa\opa2.h</file>
+         <hash>6f7e58f692dd887619809d18cf5ad89e2d437de0cf3caea1c41ccc01f7a67385</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\opa\opa3.h</file>
+         <hash>18b27f0f051bc7bca10f0b975038d8e0ab9fb2f795d767af8c05d0940ebf4398</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\opa\opa_interface.h</file>
+         <hash>eb156adfee3910bcc7d4ae1728ad1818ffba85eccf626f33ca116a4b9cc531b6</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\opa\opa_types.h</file>
+         <hash>6ede6093d7c961d73b87d491dc931d9bb145b1e3ef07eeab6bde32da2a58fe9b</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\opa\src\opa1.c</file>
+         <hash>8e07dfe46f488c3c9b9e2be2a3f04f7a4f9f3124ca683c5666bbed801dba7081</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\opa\src\opa2.c</file>
+         <hash>67386db81cf390e47c42bd59fa2133065ff620202cf208e9f54a4458d08b323d</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\opa\src\opa3.c</file>
+         <hash>497dde785178ad579d25d89e70068a1a756ddbfde0adcb3741bc1f062e7eedf8</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\pwm_hs\pwm.h</file>
+         <hash>e304f7270507c6bc29cbaad5f42f41f460c64f1a3ef8c19dabf64b6bc6266b04</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\pwm_hs\pwm_features.h</file>
+         <hash>4cfce04b7b8232dbec5d93579a03d4296bd54408b1d6cec689d01fea6ac02ff5</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\pwm_hs\pwm_hs_interface.h</file>
+         <hash>54701c0494e6ba4b29f336cc600c73c3d5cd0176bf68438696dacec8dabae4e4</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\pwm_hs\pwm_hs_types.h</file>
+         <hash>2f2b67a186ac2ea4ab0cbaa7250f32d34f82840faedcd1a69a2dd4a16187bba7</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\pwm_hs\src\pwm.c</file>
+         <hash>ec4ffc7870ca6afab1d38b9fda66b40af07eef48baf6c6a5cddabe4916473c36</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\system\clock.h</file>
+         <hash>c6e149ed3eafa39de67a023a31df87d18e68569671433a411ae837db58baf189</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\system\dmt.h</file>
+         <hash>de32d5e471aadbba12d75635e8b82053fccdd1a382719ca4ba36cbc17a745d43</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\system\interrupt.h</file>
+         <hash>55597678d840d9adb081069113a9a6787cb798ee1f5434491728a8b88c09f758</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\system\interrupt_types.h</file>
+         <hash>de078295209d5ed83a49022691fde2da33853580bf6aa67947cea8c567519f40</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\system\pins.h</file>
+         <hash>e48153d911fba4a7ab7a50d6cb2d9ff8fd9f306b3f51c2f26178082d92a7af72</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\system\reset.h</file>
+         <hash>2598367e69c46e10f0e5124b61319252c84af8e853924061cf42895507d7d8ef</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\system\reset_types.h</file>
+         <hash>c5644f580973b017f0796515b6a3e497c82c64bf32039475ea23eaacbb83bd87</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\system\src\clock.c</file>
+         <hash>feb88595fe257642119f5e70fbe82d2488420bee19d27318edadde9b00911dcb</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\system\src\config_bits.c</file>
+         <hash>9e92c2070b8d911e54d057feccd4fb762a6142af986d2571dcfef57d42b37f3b</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\system\src\dmt.c</file>
+         <hash>2469b0ba58f442555083936df93940c1dd5601bf96cf377af08ab48d43f5e0a4</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\system\src\dmt_asm.s</file>
+         <hash>9ca5c67eafa4dce3ae47d75acbd66538376f3c8e1c7336acd8de8d2d30e9c8b4</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\system\src\interrupt.c</file>
+         <hash>51902c0f123663475d2e0f6195364417ea27574372e5dd43b6bbcb6d5c6ab37a</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\system\src\pins.c</file>
+         <hash>db4355601c5717bcd64763ef1defb41e47a9d0bffb7a48bb49baf7d9a9fc3692</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\system\src\reset.c</file>
+         <hash>121fcb4affd34d5ecaa19837df85cfa453d3b3ccfedd08e82a92e8085441186d</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\system\src\system.c</file>
+         <hash>a4695d6d43596999143299d4600aa9e31a9a947bf05325fcc025d4ce6518bef3</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\system\src\traps.c</file>
+         <hash>e5f5e6a7168be183a7f3c5f5bd15481cad7dc3c965fb5616028c9c6ac12dce1e</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\system\src\where_was_i.s</file>
+         <hash>275918c3e3222db4bb4381c752b6e568485d2b0e5894f3892d28dc0fb5928b8c</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\system\system.h</file>
+         <hash>d76cc716e9f15f2ee79c4dc3aef52fc990163aeaf2b4d932acd5525b542a948e</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\system\system_types.h</file>
+         <hash>810e7ab9827ca056b68cce45c2d7fa6fece8fc40a9ffcc9c13ba09e5592958f8</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\system\traps.h</file>
+         <hash>bb5b173c2f80fa4bc9ce024e29506cd9009f937527aa332aa284401d2b1ab048</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\system\watchdog.h</file>
+         <hash>3979d0c870312ede48c99c01e9b2d89f7b47ed1ef742077a6b005be44b704c16</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\timer\sccp1.h</file>
+         <hash>9e8ffca72f105fc34827a0376323d6746be3541e9f72d937334ed4b2db7831ea</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\timer\src\sccp1.c</file>
+         <hash>620d753ba026d0506ffbafea2f90bee68fa140dcbfdf3000795daeb4f77e129c</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\timer\src\tmr1.c</file>
+         <hash>4ac9aae7abae018c200cc6fd0d40bdf56cb1a29cb6ad508b64ff473623ca213e</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\timer\timer_interface.h</file>
+         <hash>14d7d7d612fa4aaed65b066eadc5bb24507988f958e2af7f16cbb1b7c07cd615</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\timer\tmr1.h</file>
+         <hash>544c5c812d9b6f870c8c4d4168d520d7126e5ef0fbecc9afda2a620cbe783192</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\uart\src\uart2.c</file>
+         <hash>86e618be58cd4431c1a7f3021df2b359d50e972f4cd14a6a6748e8a7c25a0da5</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\uart\src\uart3.c</file>
+         <hash>a93e776909245d5a6a1fe5149287e87120dd163eadae477d99659d2e34203a64</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\uart\uart2.h</file>
+         <hash>6e78e2eea755f65b4fafb554f760b0333164ad3625bf31f107e90daf434dc112</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\uart\uart3.h</file>
+         <hash>7eef796a7e2bd1bdd0e2471be1a29046cc7ecd534aac303b10bdf85f3358bf58</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\uart\uart_interface.h</file>
+         <hash>259c5a095d1dda7a6fa50bb202da6bd59d8f7a95ba8ab6852a8005a8ef66e144</hash>
+      </entry>
+      <entry>
+         <file>mcc_generated_files\uart\uart_types.h</file>
+         <hash>828b84f9c4162bb4fb493c660680638ae08e0aaca16da6cf23eaec47fed08f13</hash>
+      </entry>
+   </generatedFileHashHistoryMap>
+</config>

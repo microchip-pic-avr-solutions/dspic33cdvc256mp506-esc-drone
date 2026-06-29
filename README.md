@@ -1,8 +1,8 @@
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="images/microchip_logo_white_red.png">
-	<source media="(prefers-color-scheme: light)" srcset="images/microchip_logo_black_red.png">
+    <source media="(prefers-color-scheme: light)" srcset="images/microchip_logo_black_red.png">
     <img alt="Microchip Logo." src="images/microchip_logo_black_red.png">
-</picture> 
+</picture>
 
 ## Sensorless FOC using ATPLL Estimator for a PMSM/BLDC Drone Propeller Motor: Drone Electronic Speed Controller (ESC) Reference Design
 
@@ -115,7 +115,7 @@ Follow the below instructions, step by step, to set up the motor control demo ap
 
 2. Set the project **cdvc_drone_br2212_can_psc.X** as the main project by right-clicking on the project name and selecting **Set as Main Project** as shown. The project name will then appear in **bold.**
     <p align="left">
-     <img  src="images/ideprojectsetup.png"></p>
+     <img  src="images/ideprojectsetup.png" width="600"></p>
 
 3. Select the desired **build configuration** from the configuration drop-down in the toolbar:
      - **default** — the motor speed reference is taken from the external potentiometer or from X2C-Scope.
@@ -230,7 +230,7 @@ To view data plots continuously, uncheck **Single-shot.** When **Single-shot** i
  ## 6. REFERENCES:
 For additional information, refer following documents or links.
 1. ATPLL Documentation “[Angle-tracking Phase-locked Loop (ATPLL)](https://microchiptech.github.io/mcaf-doc/7.0.2/algorithms/atpll.html?highlight=atpll)”
-2. Drone Electronic Speed Controller (ESC) Reference Design User's Guide
+2. [Drone Electronic Speed Controller (ESC) Reference Design](https://www.microchip.com/en-us/tools-resources/reference-designs/drone-propeller-reference-design)
 3. dsPIC33CDVC256MP506 Family datasheet [(DS70005484)](https://ww1.microchip.com/downloads/aemDocuments/documents/MCU16/ProductDocuments/DataSheets/dsPIC33CDVC256MP506-Family-Data-Sheet-DS70005484.pdf)
 4. MPLAB® X IDE User’s Guide [(DS50002027)](https://ww1.microchip.com/downloads/en/DeviceDoc/50002027E.pdf) or [MPLAB® X IDE help](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/ides/x/)
 5. [MPLAB® X IDE installation](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/ides/x/install-guide/)
